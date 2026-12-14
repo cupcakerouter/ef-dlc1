@@ -37,10 +37,11 @@ ejectEffect: none
   {
     type: RegionPart
     suffix: -pin
-	mirror: true
-	under: true
-	moveX: 2
+	mirror: false
+	under: false
+	moveX: 0
 	moveY: -2
+	progress: 0
   }
 ]
 
