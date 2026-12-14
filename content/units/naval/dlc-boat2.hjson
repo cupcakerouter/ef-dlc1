@@ -33,6 +33,26 @@ ejectEffect: none
     shootSound: shootCyclone
     shootSoundVolume: 0.3
 
+   parts: [
+      {
+        type: RegionPart
+        suffix: -pin
+        outline: false
+        xScl: 0.675
+        yScl: 0.675
+        x: -0.15
+        color: ffffff
+        colorTo: ffffff00
+        layerOffset: 0.001
+        progress: {
+          type: recoil
+          op: compress
+          start: 0.1
+          end: 0.9
+        }
+}
+]
+
 bullet: {
 
 shootEffect: [
