@@ -33,21 +33,7 @@ ejectEffect: none
     shootSound: shootCyclone
     shootSoundVolume: 0.3
 
-  drawer: {
-  type: DrawPart
-  parts: [
-    {
-      type: RegionPart
-      suffix: -pin
-	  mirror: false
-	  progress: recoil
-	  heatProgress: recoil
-	  moveY: 3
-      moveX: 3
-      moveRot: 0
-    }
-  ]
-}
+##
   
 bullet: {
 
