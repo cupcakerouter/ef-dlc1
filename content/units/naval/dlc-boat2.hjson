@@ -1,0 +1,111 @@
+outlineColor: 13151AFF
+name: boat
+description: WIP.
+type: naval
+speed: 1,
+hitSize: 8,
+health: 680,
+armor: 4,
+faceTarget: false,
+range: 125,
+rotateSpeed: 4,
+hovering: false,
+targetAir: true
+
+weapons: [
+{
+name: dlc-boat2-gun
+x: 0
+y: 0
+mirror: false
+shoot: {
+type: ShootPattern
+shots: 1
+shotDelay: 0
+}
+top: true
+inaccuracy: 0
+rotate: true
+reload: 90
+recoil: 2
+ejectEffect: none
+
+    shootSound: shootCyclone
+    shootSoundVolume: 0.3
+
+  drawer: {
+  type: DrawPart
+  parts: [
+    {
+      type: RegionPart
+      suffix: -pin
+	  mirror: true
+	  progress: recoil
+	  heatProgress: recoil
+	  moveY: 1
+      moveX: 1
+      moveRot: 0
+    }
+  ]
+}
+  
+bullet: {
+
+shootEffect: [
+    	{
+    	type: ParticleEffect
+    	particles: 8
+    	lifetime: 30
+    	layer: 100.2
+    	cone: 25
+    	length: 25
+    	sizeFrom: 0.5
+    	sizeTo: 3
+    	colorFrom: E2A000FF
+    	colorTo: E2A00000
+      },
+    	{
+    	type: ParticleEffect
+    	particles: 6
+    	lifetime: 10
+    	layer: 100.1
+    	cone: 20
+    	length: 20
+    	sizeFrom: 0.25
+    	sizeTo: 3
+    	colorFrom: E2A000FF
+    	colorTo: E2A00000
+      }
+  	]
+
+      lifeScaleRandMin: 1.05
+      lifeScaleRandMax: 1.1
+      keepVelocity: false
+      type: BasicBulletType
+      #sprite:
+      width: 8
+      height: 12
+      inaccuracy: 5
+      lifetime: 25
+      damage: 15
+      speed: 0.05
+      accel: 0.3
+      trailColor: FFA600
+      trailWidth: 1
+      trailLength: 6
+      backColor: FFA600
+      hitColor: FFA600
+      despawnEffect: {
+        type: WaveEffect
+        rotWithParent: true
+        followParent: true
+        lifetime: 8
+        sizeFrom: 0
+        sizeTo: 15
+        colorFrom: ffffff
+        colorTo: FFA600
+      }
+    }
+
+}
+]
