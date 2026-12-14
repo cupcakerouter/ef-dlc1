@@ -33,16 +33,6 @@ ejectEffect: none
     shootSound: shootCyclone
     shootSoundVolume: 0.3
 
-parts: [
-  {
-    type: RegionPart
-    suffix: -pins
-	heatProgress: recoil
-	mirror: false
-	under: true
-  }
-]
-  
 bullet: {
 
 shootEffect: [
