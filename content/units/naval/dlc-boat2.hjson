@@ -39,7 +39,7 @@ ejectEffect: none
     {
       type: RegionPart
       suffix: -pin
-	  mirror: true
+	  mirror: false
 	  progress: recoil
 	  heatProgress: recoil
 	  moveY: 1
