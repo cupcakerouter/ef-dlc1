@@ -41,6 +41,7 @@ parts: [
 	mirror: false
 	under: true
   }
+]
   
 bullet: {
 
