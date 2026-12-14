@@ -12,6 +12,17 @@ rotateSpeed: 4,
 hovering: false,
 targetAir: true
 
+
+parts: [
+  {
+    type: RegionPart
+    suffix: -pins
+	heatProgress: recoil
+	mirror: false
+	under: true
+  }
+]
+
 weapons: [
 {
 name: dlc-boat2-gun
