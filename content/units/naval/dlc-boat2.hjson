@@ -39,7 +39,7 @@ rotateSpeed: 4
     suffix: -pin
 	mirror: false
 	under: true
-	heatLayer: 50
+	heatLayer: 49
 	outline: true
 	moveX: 0
 	moveY: -3.5
