@@ -5,6 +5,7 @@ type: naval
 speed: 1,
 hitSize: 8,
 health: 680,
+rcjrcj5irckx
 armor: 4,
 faceTarget: false,
 range: 125,
