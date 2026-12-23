@@ -43,7 +43,9 @@ rotateSpeed: 4
 	outline: true
 	moveX: 0
 	moveY: -3.5
-	progress: charge
+	progress: {
+	type: reload
+	}
   }
 ]
 
