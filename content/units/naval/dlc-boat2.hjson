@@ -28,8 +28,9 @@ rotate: true
 reload: 90
 recoil: 2
 ejectEffect: none
+rotateSpeed: 2
 
-    shootSound: shootDisperse
+    shootSound: shootDiffuse
     shootSoundVolume: 0.4
 
    parts: [
