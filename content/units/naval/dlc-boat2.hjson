@@ -28,7 +28,7 @@ rotate: true
 reload: 90
 recoil: 2
 ejectEffect: none
-rotateSpeed: 2
+rotateSpeed: 4
 
     shootSound: shootDiffuse
     shootSoundVolume: 0.4
@@ -39,9 +39,10 @@ rotateSpeed: 2
     suffix: -pin
 	mirror: false
 	under: true
+	heatLayer: 60
 	moveX: 0
-	moveY: -2
-	PartProgress: 0
+	moveY: -4
+	PartProgress: 1
   }
 ]
 
