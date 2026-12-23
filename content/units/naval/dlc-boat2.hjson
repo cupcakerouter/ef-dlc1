@@ -32,21 +32,21 @@ rotateSpeed: 4
 
     shootSound: shootDiffuse
     shootSoundVolume: 0.4
-	
-parts: [
-    {
-      suffix: -heat
-      moveY: -3.5
-      blending: additive
-      outline: false
-      color: 000000
-      colorTo: ab3400
-      progress: {
-        type: heat
-        op: slope
-      }
-    }
-  ]
+
+   parts: [
+  {
+    type: RegionPart
+    suffix: -pin
+	mirror: false
+	under: true
+	heatLayerOffset: 1
+	outline: true
+	moveX: 0
+	moveY: -3.5
+	Progress: 1
+  }
+]
+
 bullet: {
 
 shootEffect: [
