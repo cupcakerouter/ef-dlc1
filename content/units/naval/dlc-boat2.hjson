@@ -5,7 +5,6 @@ type: naval
 speed: 1,
 hitSize: 8,
 health: 680,
-rcjrcj5irckx
 armor: 4,
 faceTarget: false,
 range: 125,
@@ -40,7 +39,7 @@ rotateSpeed: 4
     suffix: -pin
 	mirror: false
 	under: true
-	heatLayer: 49
+	heatLayer: 1
 	outline: true
 	moveX: 0
 	moveY: -3.5
