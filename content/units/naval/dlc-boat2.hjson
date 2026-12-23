@@ -29,8 +29,8 @@ reload: 90
 recoil: 2
 ejectEffect: none
 
-    shootSound: shootCyclone
-    shootSoundVolume: 0.3
+    shootSound: shootDisperse
+    shootSoundVolume: 0.4
 
    parts: [
   {
