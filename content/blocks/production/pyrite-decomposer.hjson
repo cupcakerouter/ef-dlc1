@@ -73,7 +73,7 @@ drawer: {
 	particleSize: 2
 	particleLife: 360
 	fadeMargin: 1
-	rotateScl: 0.1
+	rotateScl: 3
 	circleStroke: 0
     },
 		{
