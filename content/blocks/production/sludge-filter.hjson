@@ -56,7 +56,7 @@ drawer: {
     {
     type: drawParticles
     color:  8fc003FF
-	particleRad: 14
+	particleRad: 10
 	particleLife: 300
 	fadeMargin: 1
 	rotateScl: 15
