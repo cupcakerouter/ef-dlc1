@@ -1,8 +1,8 @@
 type: CellLiquid
 name: Toxic Sludge
 description: Extremely dangerous and viscous substance. Usually obtained as a by-product of industrial processes. Can be filtered to extract various materials.
-color: 8fc003
-lightColor: 3a4e00
+color: 3a4e00
+lightColor: 8fc003
 
 cells: 2
 colorFrom: 6c8916
