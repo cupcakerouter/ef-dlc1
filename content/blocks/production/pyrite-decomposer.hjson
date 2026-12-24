@@ -94,6 +94,7 @@ drawer: {
 
 updateEffect: {
   type: MultiEffect
+  updateEffectSpread: 0
   effects: [
   {
     type: ParticleEffect
