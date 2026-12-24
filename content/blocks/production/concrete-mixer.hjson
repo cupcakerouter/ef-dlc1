@@ -100,7 +100,7 @@ updateEffect: {
     baseLength: 8
     cone: 45
     useRotation: true
-	offset: 180
+	offset: 360
 	offsetX: -8	
 	offsetY: 8
 	layer: 80
