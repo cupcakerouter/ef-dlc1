@@ -87,6 +87,7 @@ updateEffectSpread: 0
 updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
+  alpha
   effects: [
   {
     type: ParticleEffect
@@ -109,7 +110,7 @@ updateEffect: {
 	offset: 180
 	offsetX: -8	
 	offsetY: 8
-	alpha: 1
+	layer: 80
   }
 ]
 }
