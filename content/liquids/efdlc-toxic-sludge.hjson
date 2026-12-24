@@ -4,6 +4,9 @@ description: Extremely dangerous and viscous substance. Usually obtained as a by
 color: 8fc003
 lightColor: 8fc00399
 
+colorFrom = 3a4e00
+colorTo = 5d7e02
+
 explosiveness: 0.25
 flammability: 0
 heatCapacity: 2
@@ -13,7 +16,7 @@ temperature: 0.2
 blockReactive: true
 moveThroughBlocks: true
 spreadTarget: efdlc-pure-water
-spreadDamage: 10
-spreadConversion: 1
+spreadDamage: 1000
+spreadConversion: 100
 
 research: efdlc-scrap
