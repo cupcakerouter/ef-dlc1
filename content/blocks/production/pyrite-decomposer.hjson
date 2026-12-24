@@ -89,7 +89,7 @@ drawer: {
 		{
 			type: DrawDefault
 		}
-## particles
+{
   type: RadialEffect
   rotationOffset: 135
   amount: 1
@@ -109,5 +109,7 @@ drawer: {
  #   sizeInterp: pow3In
  #   interp: swing 
     useRotation: false
+	}
+	}
   ]
 }
