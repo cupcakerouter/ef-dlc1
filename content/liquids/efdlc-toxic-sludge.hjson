@@ -13,5 +13,4 @@ temperature: 0.2
 blockReactive: true
 moveThroughBlocks: false
 
-spreadTarget = water
 research: efdlc-scrap
