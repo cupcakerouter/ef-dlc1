@@ -50,6 +50,17 @@ drawer: {
       suffix: -bottom
     }
     {
+      type: DrawRegion
+      suffix: -rail
+    }
+	{
+    {
+	  type: DrawGlowRegion
+	  suffix: -rail-glow
+	  glowScale: 50
+	  color: 80EAFFFF
+	}
+    {
       type: DrawLiquidRegion
 		  suffix: -liquid-1
       drawLiquid: efdlc-hydrogen-sulfide
