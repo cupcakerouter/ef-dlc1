@@ -109,8 +109,7 @@ craftEffect: {
     length: 16
     baseLength: 0
     cone: 40
-    sizeInterp: pow3In
-    interp: swing 
+
     useRotation: false
 	x: -0.375
 	y: -0.375
@@ -128,8 +127,7 @@ craftEffect: {
     length: 16
     baseLength: 0
     cone: 40
-    sizeInterp: pow3In
-    interp: swing 
+
     useRotation: false
 	x: -2
 	y: 2
@@ -146,8 +144,7 @@ craftEffect: {
     length: 16
     baseLength: 0
     cone: 40
-    sizeInterp: pow3In
-    interp: swing 
+
     useRotation: false
 	x: -4.5
 	y: 4.5
