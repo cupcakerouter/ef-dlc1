@@ -71,7 +71,6 @@ drawer: {
     color: BFB760FF
 	particleRad: 4
 	particleSize: 2
-	particleSizeInterp: pow2In
 	particleLife: 360
 	fadeMargin: 1
 	rotateScl: 3
