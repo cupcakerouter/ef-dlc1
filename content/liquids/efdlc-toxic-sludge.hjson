@@ -11,7 +11,7 @@ viscosity: 0.8
 temperature: 0.2
   
 blockReactive: true
-moveThroughBlocks: false
+moveThroughBlocks: true
 spreadTarget: efdlc-pure-water
 spreadDamage: 10
 spreadConversion: 1
