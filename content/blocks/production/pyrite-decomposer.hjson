@@ -56,8 +56,8 @@ drawer: {
     {
 	  type: DrawGlowRegion
 	  suffix: -rail-glow
-	  glowScale: 50
-	  color: 80EAFFFF
+	  glowScale: 5
+	  color: fffbce
 	}
     {
       type: DrawLiquidRegion
