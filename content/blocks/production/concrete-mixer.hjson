@@ -96,6 +96,7 @@ updateEffect: {
     sizeTo: 2
     colorFrom: 3b3833FF
     colorTo: 3b383300
+	alpha: 10
     length: 16
     baseLength: 8
     cone: 45
