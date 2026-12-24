@@ -82,3 +82,28 @@ drawer: {
 		}
   ]
 }
+
+updateEffectSpread: 0
+updateEffectChance: 1
+updateEffect: {
+  type: MultiEffect
+  effects: [
+  {
+    type: ParticleEffect
+    particles: 10
+    lifetime: 60
+    sizeFrom: 0.25
+    baseRotation: -45
+    sizeTo: 2
+    colorFrom: 3b3833FF
+    colorTo: 3b383300
+    length: 16
+    baseLength: 0
+    cone: 40
+
+    useRotation: false
+	offsetX: -8
+	offsetY: 8
+  }
+]
+}
