@@ -1,0 +1,10 @@
+name: Iron
+description: Impure iron obtained from processing pyrite. Can be used for a variety of purposes.
+type: item
+color: 958888
+flammability: 0
+explosiveness: 0
+radioactivity: 0
+charge: 0.2
+cost: 5
+hiddenOnPlanets: [serpulo, erekir, aetheria]
