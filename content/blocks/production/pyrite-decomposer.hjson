@@ -15,19 +15,18 @@ itemCapacity: 25
 outputItems: [
     efdlc-iron/2
 ]
-outputLiquids: [
-efdlc-hydrogen-sulfide/0.5
-]
+
+### Used to output hydrogen sulfide, either re-add that or remove this message.
 
 consumes: {
   power: 3
 	liquids: [
     efdlc-carbon-dioxide/0.016666666666666666666
-    efdlc-hydrogen/0.4
     efdlc-neutralizer/0.1
   ]
 	items: [
   efdlc-pyrite/2
+  efdlc-sulphur/4
 	]
 }
 craftTime: 120
