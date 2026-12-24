@@ -1,0 +1,78 @@
+type: GenericCrafter
+name: Pyrite x
+description: 
+category: crafting
+size: 3
+
+hasLiquids: true
+hasItems: true
+squareSprite: true
+hasPower: true
+
+liquidCapacity: 150
+itemCapacity: 25
+
+outputItems: [
+    copper/1
+    lead/1
+]
+outputLiquids: [
+efdlc-hydrogen-sulfide/0.5
+water/1
+]
+
+consumes: {
+  power: 3
+	liquids: [
+    efdlc-carbon-dioxide/0.016666666666666666666
+    efdlc-hydrogen/0.4
+    efdlc-neutralizer/0.1
+  ]
+	items: [
+  efdlc-pyrite/2
+	]
+}
+craftTime: 120
+
+ambientSound: loopDifferential 
+ambientSoundVolume: 0.2
+
+
+requirements: [
+  efdlc-scrap/1
+]
+
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidRegion
+		  suffix: -liquid-1
+      drawLiquid: efdlc-hydrogen-sulfide
+      alpha: 0.45
+      padding: 3
+    }
+    {
+      type: DrawLiquidRegion
+		  suffix: -liquid-2
+      drawLiquid: water
+      alpha: 0.45
+      padding: 3
+    }
+		{
+			type: DrawRegion
+			suffix: -rotator
+			spinSprite: true
+			rotateSpeed: -3
+		}    
+		{
+			type: DrawDefault
+		}
+  ]
+}
