@@ -1,6 +1,6 @@
 type: GenericCrafter
 name: Pyrite x
-description: 
+description: something 
 category: crafting
 size: 3
 
@@ -14,11 +14,9 @@ itemCapacity: 25
 
 outputItems: [
     copper/1
-    lead/1
 ]
 outputLiquids: [
 efdlc-hydrogen-sulfide/0.5
-water/1
 ]
 
 consumes: {
@@ -61,16 +59,23 @@ drawer: {
     {
       type: DrawLiquidRegion
 		  suffix: -liquid-2
-      drawLiquid: water
+      drawLiquid: efdlc-neutralzer
       alpha: 0.45
       padding: 3
     }
-		{
-			type: DrawRegion
-			suffix: -rotator
-			spinSprite: true
-			rotateSpeed: -3
-		}    
+    {
+    type: drawParticles
+
+	X: 10
+	Y: 10
+    color: FF8040FF
+	particleRad: 12
+	particleSize: 2
+	particleLife: 300
+	fadeMargin: 1
+	rotateScl: 0
+	circleStroke: 0
+    },
 		{
 			type: DrawDefault
 		}
