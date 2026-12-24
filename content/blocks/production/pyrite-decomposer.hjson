@@ -68,13 +68,12 @@ drawer: {
 
 	x: 5.5
 	y: -5.5
-    color: FF8040FF
-	particleRad: 12
+    color: BFB760FF
+	particleRad: 8
 	particleSize: 2
-	particleLife: 300
+	particleLife: 360
 	fadeMargin: 1
-	rotateScl: 0.5
-	cone: 90
+	rotateScl: 0.1
 	circleStroke: 0
     },
 		{
