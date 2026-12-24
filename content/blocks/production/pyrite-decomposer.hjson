@@ -95,8 +95,6 @@ updateEffectSpread: 0
 updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
-  updateEffectSpread: 0
-  updateEffectChance: 1
   effects: [
   {
     type: ParticleEffect
@@ -114,8 +112,6 @@ updateEffect: {
     useRotation: false
 	offsetX: -0.375
 	offsetY: -0.375
-	updateEffectSpread: 0
-	updateEffectChance: 1
   },
     {
     type: ParticleEffect
@@ -133,7 +129,6 @@ updateEffect: {
     useRotation: false
 	offsetX: -2
 	offsetY: 2
-	updateEffectSpread: 0
   },
     {
     type: ParticleEffect
@@ -151,7 +146,6 @@ updateEffect: {
     useRotation: false
 	offsetX: -4.5
 	offsetY: 4.5
-	updateEffectSpread: 0
   }
 ]
 }
