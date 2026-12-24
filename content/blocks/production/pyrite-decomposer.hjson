@@ -91,9 +91,9 @@ drawer: {
 		}
   ]
 }
-effect: {
 
-  type: multiEffect
+updateEffect: {
+  type: MultiEffect
   effects: [
   rotationOffset: 135
   amount: 1
