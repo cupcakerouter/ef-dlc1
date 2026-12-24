@@ -59,7 +59,7 @@ drawer: {
     {
       type: DrawLiquidRegion
 		  suffix: -liquid-2
-      drawLiquid: efdlc-neutralzer
+      drawLiquid: efdlc-neutralizer
       alpha: 0.45
       padding: 3
     }
