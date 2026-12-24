@@ -92,7 +92,7 @@ drawer: {
   ]
 }
 
-updateEffect: {
+effect: {
   type: MultiEffect
   effects: [
   rotationOffset: 135
