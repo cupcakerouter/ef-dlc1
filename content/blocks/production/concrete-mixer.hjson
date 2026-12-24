@@ -96,7 +96,9 @@ updateEffect: {
     baseRotation: 135
     sizeTo: 2
     colorFrom: 3b3833
-    colorTo: 3b383300
+    colorTo: 3b3833
+	strokeFrom: 1
+	strokeTo: 0
     length: 16
     baseLength: 0
     cone: 40
