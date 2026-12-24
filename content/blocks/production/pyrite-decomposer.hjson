@@ -13,7 +13,7 @@ liquidCapacity: 150
 itemCapacity: 25
 
 outputItems: [
-    copper/1
+    efdlc-iron/2
 ]
 outputLiquids: [
 efdlc-hydrogen-sulfide/0.5
