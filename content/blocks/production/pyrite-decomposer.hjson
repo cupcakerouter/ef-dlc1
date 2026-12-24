@@ -95,6 +95,7 @@ drawer: {
 updateEffect: {
   type: MultiEffect
   updateEffectSpread: 0
+  updateEffectChance: 1
   effects: [
   {
     type: ParticleEffect
@@ -113,6 +114,7 @@ updateEffect: {
 	x: -0.375
 	y: -0.375
 	updateEffectSpread: 0
+	updateEffectChance: 1
   },
     {
     type: ParticleEffect
