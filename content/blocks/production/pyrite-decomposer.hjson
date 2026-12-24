@@ -104,13 +104,51 @@ craftEffect: {
     sizeFrom: 0.25
     baseRotation: 45
     sizeTo: 2
-    colorFrom: d0c3af80
-    colorTo: d0c3af00
+    colorFrom: 666666FF
+    colorTo: 66666600
     length: 16
     baseLength: 0
     cone: 40
- #   sizeInterp: pow3In
- #   interp: swing 
+    sizeInterp: pow3In
+    interp: swing 
     useRotation: false
+	x: -0.375
+	y: -0.375
   }
 }
+    effect: {
+    type: ParticleEffect
+    particles: 10
+    lifetime: 60
+    sizeFrom: 0.25
+    baseRotation: 45
+    sizeTo: 2
+    colorFrom: 666666FF
+    colorTo: 66666600
+    length: 16
+    baseLength: 0
+    cone: 40
+    sizeInterp: pow3In
+    interp: swing 
+    useRotation: false
+	x: -2
+	y: 2
+  }
+    effect: {
+    type: ParticleEffect
+    particles: 10
+    lifetime: 60
+    sizeFrom: 0.25
+    baseRotation: 45
+    sizeTo: 2
+    colorFrom: 666666FF
+    colorTo: 66666600
+    length: 16
+    baseLength: 0
+    cone: 40
+    sizeInterp: pow3In
+    interp: swing 
+    useRotation: false
+	x: -4.5
+	y: 4.5
+  }
