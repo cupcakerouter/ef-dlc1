@@ -1,11 +1,9 @@
-type: Liquid
+type: cellLiquid
 name: Toxic Sludge
 description: Extremely dangerous and viscous substance. Usually obtained as a by-product of industrial processes. Can be filtered to extract various materials.
 color: 8fc003
 lightColor: 8fc00399
 
-colorFrom = 3a4e00
-colorTo = 5d7e02
 
 explosiveness: 0.25
 flammability: 0
