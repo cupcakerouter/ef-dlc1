@@ -91,14 +91,13 @@ drawer: {
 		}
   ]
 }
-
+updateEffectSpread: 0
+updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
   updateEffectSpread: 0
   updateEffectChance: 1
   effects: [
-  updateEffectSpread: 0
-  updateEffectChance: 1
   {
     type: ParticleEffect
     particles: 10
