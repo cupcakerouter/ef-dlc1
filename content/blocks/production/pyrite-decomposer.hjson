@@ -112,8 +112,8 @@ updateEffect: {
     cone: 40
 
     useRotation: false
-	x: -0.375
-	y: -0.375
+	offsetX: -0.375
+	offsetY: -0.375
 	updateEffectSpread: 0
 	updateEffectChance: 1
   },
@@ -131,8 +131,8 @@ updateEffect: {
     cone: 40
 
     useRotation: false
-	x: -2
-	y: 2
+	offsetX: -2
+	offsetY: 2
 	updateEffectSpread: 0
   },
     {
@@ -149,8 +149,8 @@ updateEffect: {
     cone: 40
 
     useRotation: false
-	x: -4.5
-	y: 4.5
+	offsetX: -4.5
+	offsetY: 4.5
 	updateEffectSpread: 0
   }
 ]
