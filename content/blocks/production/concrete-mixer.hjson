@@ -87,7 +87,7 @@ updateEffectSpread: 0
 updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
-  alpha
+  alpha: 1000
   effects: [
   {
     type: ParticleEffect
