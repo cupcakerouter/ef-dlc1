@@ -91,8 +91,9 @@ drawer: {
 		}
   ]
 }
-
-craftEffect: {
+effect: [
+type: multiEffect:
+updateEffect: {
   type: RadialEffect
   rotationOffset: 135
   amount: 1
@@ -114,7 +115,7 @@ craftEffect: {
 	x: -0.375
 	y: -0.375
   },
-    effect: {
+    updateEffect : {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -131,8 +132,7 @@ craftEffect: {
 	x: -2
 	y: 2
   },
-  
-    effect: {
+    updateEffect : {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -150,3 +150,4 @@ craftEffect: {
 	y: 4.5
   }
 }
+]
