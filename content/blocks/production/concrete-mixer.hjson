@@ -90,20 +90,21 @@ updateEffect: {
   effects: [
   {
     type: ParticleEffect
-    particles: 10
+    particles: 1
     lifetime: 60
     sizeFrom: 0.25
     sizeTo: 2
-    colorFrom: d0c3afFF
+    colorFrom: d0c3af99
     colorTo: d0c3af00
     length: 16
     baseLength: 8
     cone: 45
     useRotation: true
 	offset: 360
+    baseRotation: 135
 	offsetX: -8	
 	offsetY: 8
-	layer: 80
+	layer: 100
   }
 ]
 }
