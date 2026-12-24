@@ -101,9 +101,9 @@ craftEffect: {
     type: ParticleEffect
     particles: 10
     lifetime: 60
-    sizeFrom: 1
+    sizeFrom: 0.25
     baseRotation: 45
-    sizeTo: 3
+    sizeTo: 2
     colorFrom: d0c3af80
     colorTo: d0c3af00
     length: 16
