@@ -113,9 +113,8 @@ craftEffect: {
     useRotation: false
 	x: -0.375
 	y: -0.375
-  }
-}
-    craftEffect: {
+  },
+    effect: {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -131,8 +130,9 @@ craftEffect: {
     useRotation: false
 	x: -2
 	y: 2
-  }
-    craftEffect: {
+  },
+  
+    effect: {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -149,3 +149,5 @@ craftEffect: {
 	x: -4.5
 	y: 4.5
   }
+}
+
