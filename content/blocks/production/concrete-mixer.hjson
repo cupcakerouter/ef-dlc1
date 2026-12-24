@@ -103,7 +103,7 @@ updateEffect: {
 
     useRotation: true
 	offsetX: -8	
-	offsetY: 12
+	offsetY: -8
   }
 ]
 }
