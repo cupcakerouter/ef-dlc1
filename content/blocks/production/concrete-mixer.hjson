@@ -94,8 +94,8 @@ updateEffect: {
     lifetime: 60
     sizeFrom: 0.25
     sizeTo: 2
-    colorFrom: 3b3833FF
-    colorTo: 3b383300
+    colorFrom: d0c3afFF
+    colorTo: d0c3af00
     length: 16
     baseLength: 8
     cone: 45
