@@ -89,5 +89,25 @@ drawer: {
 		{
 			type: DrawDefault
 		}
+## particles
+  type: RadialEffect
+  rotationOffset: 135
+  amount: 1
+  lengthOffset: 4
+  effect: {
+    type: ParticleEffect
+    particles: 10
+    lifetime: 60
+    sizeFrom: 1
+    sizeTo: 4
+    baseRotation: 45
+    colorFrom: d0c3af80
+    colorTo: d0c3af00
+    length: 16
+    baseLength: 0
+    cone: 30
+ #   sizeInterp: pow3In
+ #   interp: swing 
+    useRotation: false
   ]
 }
