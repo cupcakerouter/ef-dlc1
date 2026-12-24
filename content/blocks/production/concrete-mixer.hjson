@@ -99,7 +99,7 @@ updateEffect: {
     length: 16
     baseLength: 0
     cone: 1
-    useRotation: false
+    useRotation: true
 	offset: 90
 	offsetX: -8	
 	offsetY: 8
