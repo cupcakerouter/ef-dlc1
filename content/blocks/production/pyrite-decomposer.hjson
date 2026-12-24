@@ -95,9 +95,6 @@ drawer: {
 updateEffect: {
   type: MultiEffect
   effects: [
-  rotationOffset: 135
-  amount: 1
-  lengthOffset: 4
   effect: {
     type: ParticleEffect
     particles: 10
