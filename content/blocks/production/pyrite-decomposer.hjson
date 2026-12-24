@@ -127,8 +127,8 @@ updateEffect: {
     cone: 40
 
     useRotation: false
-	offsetX: -2
-	offsetY: 2
+	offsetX: -20
+	offsetY: 20
   },
     {
     type: ParticleEffect
