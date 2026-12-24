@@ -34,7 +34,9 @@ ambientSoundVolume: 0.1
 
 
 requirements: [
-  efdlc-scrap/1
+  efdlc-scrap/40
+  efdlc-copper/25
+  efdlc-arsenic/25
 ]
 
 
