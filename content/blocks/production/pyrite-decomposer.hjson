@@ -53,7 +53,6 @@ drawer: {
       type: DrawRegion
       suffix: -rail
     }
-	{
     {
 	  type: DrawGlowRegion
 	  suffix: -rail-glow
