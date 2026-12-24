@@ -66,8 +66,8 @@ drawer: {
     {
     type: drawParticles
 
-	X: 10
-	Y: 10
+	offsetX: 10
+	offsetY: 10
     color: FF8040FF
 	particleRad: 12
 	particleSize: 2
