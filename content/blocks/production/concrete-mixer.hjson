@@ -102,7 +102,7 @@ updateEffect: {
     useRotation: false
 	offset: 0
     baseRotation: 135
-	offsetX: 0
+	offsetX: 8
 	offsetY: 0
 	layer: 100
   }
