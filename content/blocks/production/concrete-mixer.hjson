@@ -98,9 +98,10 @@ updateEffect: {
 	alphaFrom: 10000
 	opacity: 10000
 	opacityFrom: 10000
+	brightness: 100000
+	brightnessFrom: 10000
     colorFrom: 3b3833FF
     colorTo: 3b383300
-	opacity: 10
     length: 16
     baseLength: 8
     cone: 45
