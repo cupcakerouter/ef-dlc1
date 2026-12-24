@@ -98,7 +98,7 @@ updateEffect: {
     colorTo: 3b383300
     length: 16
     baseLength: 0
-    cone: 1
+    cone: -135
     useRotation: false
 	offset: 135
 	offsetX: -8	
