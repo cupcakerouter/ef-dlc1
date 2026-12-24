@@ -95,7 +95,7 @@ drawer: {
 updateEffect: {
   type: MultiEffect
   effects: [
-  effect: {
+  {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -112,7 +112,7 @@ updateEffect: {
 	x: -0.375
 	y: -0.375
   },
-    effect : {
+    {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -129,7 +129,7 @@ updateEffect: {
 	x: -2
 	y: 2
   },
-    effect : {
+    {
     type: ParticleEffect
     particles: 10
     lifetime: 60
