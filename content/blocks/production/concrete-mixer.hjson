@@ -87,7 +87,6 @@ updateEffectSpread: 0
 updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
-  alpha: 1000
   effects: [
   {
     type: ParticleEffect
@@ -95,12 +94,6 @@ updateEffect: {
     lifetime: 60
     sizeFrom: 0.25
     sizeTo: 2
-	alpha: 1000
-	alphaFrom: 10000
-	opacity: 10000
-	opacityFrom: 10000
-	brightness: 100000
-	brightnessFrom: 10000
     colorFrom: 3b3833FF
     colorTo: 3b383300
     length: 16
