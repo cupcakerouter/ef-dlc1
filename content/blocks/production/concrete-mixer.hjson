@@ -94,6 +94,10 @@ updateEffect: {
     lifetime: 60
     sizeFrom: 0.25
     sizeTo: 2
+	alpha: 1000
+	alphaFrom: 10000
+	opacity: 10000
+	opacityFrom: 10000
     colorFrom: 3b3833FF
     colorTo: 3b383300
 	opacity: 10
