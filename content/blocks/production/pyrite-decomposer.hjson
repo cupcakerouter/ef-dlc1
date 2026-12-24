@@ -92,7 +92,7 @@ drawer: {
   ]
 }
 
-craftEffect: {
+craftEffect: [
   type: RadialEffect
   rotationOffset: 135
   amount: 1
@@ -150,4 +150,4 @@ craftEffect: {
 	y: 4.5
   }
 }
-
+]
