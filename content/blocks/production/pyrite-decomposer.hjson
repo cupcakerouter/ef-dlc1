@@ -92,13 +92,13 @@ drawer: {
   ]
 }
 
-effect: {
+updateEffect: {
   type: MultiEffect
   effects: [
   rotationOffset: 135
   amount: 1
   lengthOffset: 4
-  updateEffect: {
+  effect: {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -115,7 +115,7 @@ effect: {
 	x: -0.375
 	y: -0.375
   },
-    updateEffect : {
+    effect : {
     type: ParticleEffect
     particles: 10
     lifetime: 60
@@ -132,7 +132,7 @@ effect: {
 	x: -2
 	y: 2
   },
-    updateEffect : {
+    effect : {
     type: ParticleEffect
     particles: 10
     lifetime: 60
