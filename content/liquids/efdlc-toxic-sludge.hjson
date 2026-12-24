@@ -4,6 +4,7 @@ description: Extremely dangerous and viscous substance. Usually obtained as a by
 color: 8fc003
 lightColor: 8fc00399
 
+cells: 10000
 
 
 
@@ -17,6 +18,6 @@ blockReactive: true
 moveThroughBlocks: true
 spreadTarget: efdlc-pure-water
 spreadDamage: 10
-spreadConversion: 100
+spreadConversion: 1
 
 research: efdlc-scrap
