@@ -112,6 +112,7 @@ updateEffect: {
     useRotation: false
 	x: -0.375
 	y: -0.375
+	updateEffectSpread: 0
   },
     {
     type: ParticleEffect
@@ -129,6 +130,7 @@ updateEffect: {
     useRotation: false
 	x: -2
 	y: 2
+	updateEffectSpread: 0
   },
     {
     type: ParticleEffect
@@ -146,6 +148,7 @@ updateEffect: {
     useRotation: false
 	x: -4.5
 	y: 4.5
+	updateEffectSpread: 0
   }
 ]
 }
