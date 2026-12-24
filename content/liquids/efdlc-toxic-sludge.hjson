@@ -13,5 +13,7 @@ temperature: 0.2
 blockReactive: true
 moveThroughBlocks: false
 spreadTarget: efdlc-pure-water
+spreadDamage: 10
+spreadConversion: 1
 
 research: efdlc-scrap
