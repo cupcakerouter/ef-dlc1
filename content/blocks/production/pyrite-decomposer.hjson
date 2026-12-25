@@ -142,7 +142,7 @@ updateEffect: {
     colorTo: 66666600
     length: 16
     baseLength: 0
-    cone: 0
+    cone: 2p
 
     useRotation: true
 	offset: -45
