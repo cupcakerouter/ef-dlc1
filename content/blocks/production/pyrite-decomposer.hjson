@@ -145,7 +145,7 @@ updateEffect: {
     cone: 20
 
     useRotation: false
-	offset: 90
+	offset: 0
 	offsetX: 4.5
 	offsetY: 0
   }
