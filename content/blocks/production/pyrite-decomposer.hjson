@@ -100,7 +100,7 @@ updateEffect: {
     particles: 10
     lifetime: 60
     sizeFrom: 0.25
-    baseRotation: 45
+    baseRotation: 135
     sizeTo: 2
     colorFrom: 666666FF
     colorTo: 66666600
@@ -109,15 +109,16 @@ updateEffect: {
     cone: 40
 
     useRotation: false
+	offset: 45
 	offsetX: -0.375
-	offsetY: -0.375
+	offsetY: 0
   },
     {
     type: ParticleEffect
     particles: 10
     lifetime: 60
     sizeFrom: 0.25
-    baseRotation: 45
+    baseRotation: 135
     sizeTo: 2
     colorFrom: 666666FF
     colorTo: 66666600
@@ -126,15 +127,16 @@ updateEffect: {
     cone: 40
 
     useRotation: false
-	offsetX: -20
-	offsetY: 20
+	offset: 45
+	offsetX: -2.5
+	offsetY: 0
   },
     {
     type: ParticleEffect
     particles: 10
     lifetime: 60
     sizeFrom: 0.25
-    baseRotation: 45
+    baseRotation: 135
     sizeTo: 2
     colorFrom: 666666FF
     colorTo: 66666600
@@ -143,8 +145,9 @@ updateEffect: {
     cone: 40
 
     useRotation: true
+	offset: 45
 	offsetX: -4.5
-	offsetY: 4.5
+	offsetY: 0
   }
 ]
 }
