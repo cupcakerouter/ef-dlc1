@@ -106,11 +106,11 @@ updateEffect: {
     colorTo: 66666600
     length: 16
     baseLength: 0
-    cone: 40
+    cone: 0
 
     useRotation: false
 	offset: 45
-	offsetX: -0.375
+	offsetX: -0.75
 	offsetY: 0
   },
     {
@@ -124,11 +124,11 @@ updateEffect: {
     colorTo: 66666600
     length: 16
     baseLength: 0
-    cone: 40
+    cone: 0
 
     useRotation: false
 	offset: 45
-	offsetX: -2.5
+	offsetX: -5
 	offsetY: 0
   },
     {
@@ -142,11 +142,11 @@ updateEffect: {
     colorTo: 66666600
     length: 16
     baseLength: 0
-    cone: 40
+    cone: 0
 
     useRotation: true
 	offset: 45
-	offsetX: -4.5
+	offsetX: -9
 	offsetY: 0
   }
 ]
