@@ -53,7 +53,6 @@ bullet: {
 sprite: mine-bullet
       backColor: 2b8391
       frontColor: 7bdbea
-	lifetime: 120
 parts: [
 {
 type: FlarePart
@@ -76,7 +75,7 @@ shootSmokeSquareBig
       width: 8
       height: 12
       inaccuracy: 5
-      lifetime: 25
+      lifetime: 90
       damage: 15
       speed: 0.05
       accel: 0.3
