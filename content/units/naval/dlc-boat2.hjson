@@ -1,10 +1,10 @@
 outlineColor: 13151AFF
 name: boat
-description: WIP.
+description: Small naval unit. Fires an accurate projectile.
 type: naval
 speed: 1,
-hitSize: 10,
-health: 680,
+hitSize: 12,
+health: 1000,
 armor: 4,
 faceTarget: false,
 range: 125,
