@@ -90,7 +90,7 @@ shootBigSmoke2
 
       trailParam: 1.6
       trailInterval: 1.5
-      trailEffect: disperseTrail
+      trailEffect: incendTrail
 	  
       despawnEffect: {
         type: WaveEffect
