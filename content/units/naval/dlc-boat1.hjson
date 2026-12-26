@@ -77,7 +77,7 @@ shootEffect: [
       trailWidth: 1
       trailLength: 6
       backColor: 2b8391
-      frontColor: 2b8391
+      frontColor: 7bdbea
       color: 2b8391
       hitColor: 2b8391
 
