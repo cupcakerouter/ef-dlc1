@@ -1,9 +1,12 @@
-type: consumeGenerator
+type: genericCrafter
 name: Sulphur Generator 
 description: placeholder 
 size: 2
 health: 400
 squareSprite: true
+outputsPower: true
+outputsLiquid: true
+itemCapacity: 20
 category: power
 hasPower: true
 
@@ -20,4 +23,4 @@ outputLiquids: [
   efdlc-toxic-sludge/0.1
   ]
 itemDuration: 60
-powerGeneration: 2
+powerProduction: 2
