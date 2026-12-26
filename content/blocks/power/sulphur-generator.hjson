@@ -78,10 +78,10 @@ updateEffect: {
     cone: 0
 
     useRotation: false
-	offset: 135
+	offset: 0
 	offsetX: -4.25
 	offsetY: 0
-	layer: 150
+	layer: 100
   }
 ]
 }
