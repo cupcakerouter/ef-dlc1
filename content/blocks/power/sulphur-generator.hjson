@@ -22,7 +22,7 @@ consumes: {
     efdlc-sulphur/1
   ]
   liquids: [
-  efdlc-neutralizer/0.1
+  efdlc-neutralizer/0.01666666666666
   ]
 }
 
