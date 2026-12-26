@@ -59,7 +59,7 @@ parts: [
 type: FlarePart
 color1: 2b8391
 color2: 2b8391
-followRotation: true
+followRotation: false
 radius: 10
 radiusTo: 100
 }
