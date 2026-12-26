@@ -11,7 +11,9 @@ category: power
 hasPower: true
 
 requirements: [
-  efdlc-copper/24
+  efdlc-scrap/30
+  efdlc-copper/15
+  efdlc-iron/5
 ]
 
 itemDuration: 120
@@ -19,16 +21,15 @@ consumes: {
   items: [
     efdlc-sulphur/1
   ]
+  liquids: [
+  efdlc-neutralizer/0.1
+  ]
 }
 
 powerProduction: 2
 
 //GenericCrafter has outputLiquid and outputLiquids, ConsumeGenerator only has outputLiquid
 ## ^^^ thanks for this, I will make sure to forget it the next time I need to use it
-
-outputLiquid: efdlc-toxic-sludge/0.1
-dumpExtraLiquid: false
-ignoreLiquidFullness: false
 
 drawer: {
   type: DrawMulti
