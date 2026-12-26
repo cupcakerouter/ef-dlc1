@@ -53,7 +53,7 @@ bullet: {
 
 shootEffect: [
 shootSmokeDisperse
-launch
+launchAccelerator
 shootBigSmoke2
   	]
       lifeScaleRandMin: 1.05
