@@ -75,10 +75,11 @@ shootEffect: [
     	sizeTo: 3
     	colorFrom: E2A000FF
     	colorTo: E2A00000
-      }
+      },
+	  {
+	  effect: shootSmokeDisperse
+	  }
   	]
-
-shootEffect: shootSmokeDisperse
 
       lifeScaleRandMin: 1.05
       lifeScaleRandMax: 1.1
