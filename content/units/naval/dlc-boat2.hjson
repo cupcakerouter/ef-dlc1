@@ -60,8 +60,8 @@ type: FlarePart
 color1: 2b8391
 color2: 2b8391
 followRotation: true
-radius: 1.25
-radiusTo: 3
+radius: 10
+radiusTo: 100
 }
 ]
 shootEffect: [
