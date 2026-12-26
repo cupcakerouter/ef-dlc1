@@ -56,8 +56,8 @@ sprite: mine-bullet
 parts: [
 {
 type: FlarePart
-color1: 2b8391
-color2: 2b8391
+color1: 79cbd8
+color2: 79cbd8
 followRotation: false
 radius: 30
 radiusTo: 8
@@ -74,10 +74,10 @@ shootSmokeSquareBig
       #sprite:
       width: 8
       height: 12
-      inaccuracy: 5
-      lifetime: 90
+      inaccuracy: 0
+      lifetime: 45
       damage: 100
-      speed: 2
+      speed: 4
       trailColor: 2b8391
       trailWidth: 1
       trailLength: 6
