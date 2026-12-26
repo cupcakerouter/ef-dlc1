@@ -59,7 +59,7 @@ drawer: {
   ]
 }
 
-
+generateEffectRange: 0
 generateEffect: {
   type: RadialEffect
   rotationOffset: 135
@@ -67,14 +67,14 @@ generateEffect: {
   lengthOffset: 4
   effect: {
     type: ParticleEffect
-    particles: 10
+    particles: 8
     lifetime: 60
-    sizeFrom: 1
+    sizeFrom: 0.5
     baseRotation: 90
     sizeTo: 3
-    colorFrom: d0c3af80
-    colorTo: d0c3af00
-    length: 16
+    colorFrom: fffcce80
+    colorTo: fffcce00
+    length: 18
     baseLength: 0
     cone: 40
  #   sizeInterp: pow3In
