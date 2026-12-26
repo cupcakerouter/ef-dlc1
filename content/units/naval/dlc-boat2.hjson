@@ -54,11 +54,11 @@ bullet: {
 shootEffect: [
     	{
     	type: ParticleEffect
-    	particles: 8
+    	particles: 16
     	lifetime: 30
     	layer: 100.2
     	cone: 20
-    	length: 35
+    	length: 30
 		sizeInterp: pow2In
     	sizeFrom: 0.5
     	sizeTo: 2
