@@ -23,3 +23,34 @@ consumes: {
 # outputLiquid: efdlc-toxic-sludge/0.1
 
 powerProduction: 2
+
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: efdlc-toxic-sludge
+      alpha: 0.1
+      padding: 3
+      suffix: -liquid
+    } 
+    {
+	  type: DrawCrucibleFlame
+	  particleRad: 10
+	  flameRad: 3
+	  partcileSize: 4
+	  rotateScl: 2
+	  particles: 50
+	  particleLife: 120
+	}
+    {
+      type: DrawDefault
+    }
+  ]
+}
+	
