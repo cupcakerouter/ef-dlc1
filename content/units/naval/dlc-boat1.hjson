@@ -44,8 +44,8 @@ shootEffect: [
     	length: 25
     	sizeFrom: 0.5
     	sizeTo: 3
-    	colorFrom: 8ce7f5FF
-    	colorTo: 8ce7f500
+    	colorFrom: 46afc0FF
+    	colorTo: 46afc000
       },
     	{
     	type: ParticleEffect
@@ -56,8 +56,8 @@ shootEffect: [
     	length: 20
     	sizeFrom: 0.25
     	sizeTo: 3
-    	colorFrom: 8ce7f5FF
-    	colorTo: 8ce7f500
+    	colorFrom: 46afc0FF
+    	colorTo: 46afc000
       }
   	]
 
@@ -73,12 +73,12 @@ shootEffect: [
       damage: 15
       speed: 0.05
       accel: 0.3
-      trailColor: 8ce7f5
+      trailColor: 46afc0
       trailWidth: 1
       trailLength: 6
-      backColor: 8ce7f5
-      frontColour: 8ce7f5
-      hitColor: 8ce7f5
+      backColor: 46afc0
+      frontColour: 46afc0
+      hitColor: 46afc0
       despawnEffect: {
         type: WaveEffect
         rotWithParent: true
@@ -87,7 +87,7 @@ shootEffect: [
         sizeFrom: 0
         sizeTo: 15
         colorFrom: ffffff
-        colorTo: 8ce7f5
+        colorTo: 46afc0
       }
     }
 
