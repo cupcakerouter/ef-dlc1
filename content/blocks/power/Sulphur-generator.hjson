@@ -11,13 +11,13 @@ requirements: [
   efdlc-copper/24
 ]
 
-consumes: [
+consumes: {
 items: [
 efdlc-sulphur/1
        ]
-]
-outputLiquids: [
+}
+outputLiquids: {
   efdlc-toxic-sludge/0.1
-  ]
+  }
 itemDuration: 60
 powerGeneration: 2
