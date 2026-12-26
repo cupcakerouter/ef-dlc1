@@ -3,7 +3,7 @@ name: boat
 description: WIP.
 type: naval
 speed: 1,
-hitSize: 8,
+hitSize: 10,
 health: 680,
 armor: 4,
 faceTarget: false,
@@ -53,6 +53,12 @@ bullet: {
 sprite: mine-bullet
       backColor: 2b8391
       frontColor: 7bdbea
+
+parts: [
+{
+type: FlarePart
+}
+]
 shootEffect: [
 shootSmokeDisperse
 
