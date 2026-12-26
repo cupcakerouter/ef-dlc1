@@ -40,7 +40,7 @@ drawer: {
     {
       type: DrawLiquidRegion
       drawLiquid: efdlc-toxic-sludge
-      alpha: 0.1
+      alpha: 0.75
       padding: 3
       suffix: -liquid
     } 
