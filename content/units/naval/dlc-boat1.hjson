@@ -80,6 +80,14 @@ shootEffect: [
       frontColor: 2b8391
       color: 2b8391
       hitColor: 2b8391
+
+      trailColor: 2b8391FF
+      trailWidth: 2
+      trailLength: 5
+      trailParam: 1.6
+      trailInterval: 3
+      trailEffect: missileTrail
+      
       despawnEffect: {
         type: WaveEffect
         rotWithParent: true
