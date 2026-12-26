@@ -57,24 +57,24 @@ shootEffect: [
     	particles: 8
     	lifetime: 30
     	layer: 100.2
-    	cone: 25
-    	length: 25
+    	cone: 20
+    	length: 35
     	sizeFrom: 0.5
     	sizeTo: 3
-    	colorFrom: E2A000FF
-    	colorTo: E2A00000
+    	colorFrom: 2b8391ff
+    	colorTo: 2b839100
       },
     	{
     	type: ParticleEffect
-    	particles: 6
-    	lifetime: 10
+    	particles: 10
+    	lifetime: 30
     	layer: 100.1
-    	cone: 20
-    	length: 20
+    	cone: 120
+    	length: 15
     	sizeFrom: 0.25
     	sizeTo: 3
-    	colorFrom: E2A000FF
-    	colorTo: E2A00000
+    	colorFrom: 2b8391ff
+    	colorTo: 2b839100
       },
   	]
 smokeEffect: shootSmokeDisperse
@@ -90,11 +90,11 @@ smokeEffect: shootSmokeDisperse
       damage: 15
       speed: 0.05
       accel: 0.3
-      trailColor: FFA600
+      trailColor: 2b8391
       trailWidth: 1
       trailLength: 6
-      backColor: FFA600
-      hitColor: FFA600
+      backColor: 2b8391
+      hitColor: 2b8391
       despawnEffect: {
         type: WaveEffect
         rotWithParent: true
@@ -103,7 +103,7 @@ smokeEffect: shootSmokeDisperse
         sizeFrom: 0
         sizeTo: 15
         colorFrom: ffffff
-        colorTo: FFA600
+        colorTo: 2b8391
       }
     }
 
