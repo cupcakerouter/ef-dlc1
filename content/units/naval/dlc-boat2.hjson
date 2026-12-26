@@ -56,7 +56,6 @@ sprite: mine-bullet
 shootEffect: [
 shootSmokeDisperse
 shootBigSmoke2
-
         {
         type: ParticleEffect
         particles: 16
@@ -88,6 +87,11 @@ shootBigSmoke2
       trailLength: 6
       backColor: 2b8391
       hitColor: 2b8391
+
+      trailParam: 1.6
+      trailInterval: 1.5
+      trailEffect: disperseTrail
+	  
       despawnEffect: {
         type: WaveEffect
         rotWithParent: true
