@@ -74,7 +74,7 @@ shootEffect: [
       speed: 0.05
       accel: 0.3
       trailColor: 2b8391
-      trailWidth: 1
+      trailWidth: 1.5
       trailLength: 6
       backColor: 2b8391
       frontColor: 7bdbea
