@@ -5,6 +5,7 @@ size: 2
 health: 400
 squareSprite: true
 outputsLiquid: true
+hasLiquids: true
 itemCapacity: 20
 category: power
 hasPower: true
