@@ -59,7 +59,8 @@ drawer: {
   ]
 }
 
-craftEffect: {
+
+generateEffect: {
   type: RadialEffect
   rotationOffset: 135
   amount: 1
@@ -80,33 +81,4 @@ craftEffect: {
  #   interp: swing 
     useRotation: false
   }
-}
-
-
-	
-updateEffectSpread: 0
-updateEffectChance: 1
-updateEffect: {
-  type: MultiEffect
-  effects: [
-  {
-    type: ParticleEffect
-    particles: 10
-    lifetime: 60
-    sizeFrom: 0.25
-    baseRotation: 135
-    sizeTo: 2
-    colorFrom: 666666FF
-    colorTo: 66666600
-    length: 16
-    baseLength: 0
-    cone: 0
-
-    useRotation: false
-	offset: 0
-	offsetX: -4.25
-	offsetY: 0
-	layer: 100
-  }
-]
 }
