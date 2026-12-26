@@ -12,9 +12,9 @@ requirements: [
 ]
 
 consumes: [
-items: {
+items: [
 efdlc-sulphur/1
-       }
+       ]
 ]
 outputLiquids: [
   efdlc-toxic-sludge/0.1
