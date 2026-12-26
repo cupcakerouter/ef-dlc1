@@ -59,23 +59,12 @@ shootEffect: [
     	layer: 100.2
     	cone: 20
     	length: 35
+		sizeInterp: pow2In
     	sizeFrom: 0.5
-    	sizeTo: 3
+    	sizeTo: 2
     	colorFrom: 2b8391ff
     	colorTo: 2b839100
-      },
-    	{
-    	type: ParticleEffect
-    	particles: 10
-    	lifetime: 30
-    	layer: 100.1
-    	cone: 120
-    	length: 15
-    	sizeFrom: 0.25
-    	sizeTo: 3
-    	colorFrom: 2b8391ff
-    	colorTo: 2b839100
-      },
+      }
   	]
 smokeEffect: shootSmokeDisperse
       lifeScaleRandMin: 1.05
