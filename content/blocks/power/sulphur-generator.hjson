@@ -21,7 +21,9 @@ consumes: {
   ]
 }
 //GenericCrafter has outputLiquid and outputLiquids, ConsumeGenerator only has outputLiquid
-# outputLiquid: efdlc-toxic-sludge/0.1
+## ^^^ thanks for this, I will make sure to forget it the next time I need to use it
+
+outputLiquid: efdlc-toxic-sludge/0.1
 
 powerProduction: 2
 
