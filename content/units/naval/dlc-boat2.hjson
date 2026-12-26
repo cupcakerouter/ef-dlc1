@@ -88,9 +88,9 @@ shootBigSmoke2
       backColor: 2b8391
       hitColor: 2b8391
 
-      trailParam: 1.6
-      trailInterval: 1.5
-      trailEffect: incendTrail
+      trailParam: 2
+      trailInterval: 1
+      trailEffect: missileTrail
 	  
       despawnEffect: {
         type: WaveEffect
