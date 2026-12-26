@@ -55,21 +55,8 @@ sprite: mine-bullet
       frontColor: 7bdbea
 shootEffect: [
 shootSmokeDisperse
-shootBigSmoke2
+
 shootSmokeSquareBig
-        {
-        type: ParticleEffect
-        particles: 16
-        lifetime: 30
-        layer: 100.2
-        cone: 20
-        length: 30
-        sizeInterp: pow2In
-        sizeFrom: 0.5
-        sizeTo: 2
-        colorFrom: 2b8391ff
-        colorTo: 2b839100
-      }
   	]
       lifeScaleRandMin: 1.05
       lifeScaleRandMax: 1.1
