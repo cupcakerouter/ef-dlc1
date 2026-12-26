@@ -57,6 +57,11 @@ sprite: mine-bullet
 parts: [
 {
 type: FlarePart
+color1: 2b8391
+color2: 2b8391
+followRotation: true
+radius: 1.25
+radiusTo: 3
 }
 ]
 shootEffect: [
