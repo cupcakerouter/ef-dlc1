@@ -76,11 +76,8 @@ shootEffect: [
     	colorFrom: E2A000FF
     	colorTo: E2A00000
       },
-	  {
-	  type: shootSmokeDisperse
-	  }
   	]
-
+smokeEffect: shootSmokeDisperse
       lifeScaleRandMin: 1.05
       lifeScaleRandMax: 1.1
       keepVelocity: false
