@@ -1,4 +1,4 @@
-type: PowerGenerator
+type: ConsumeGenerator
 name: Sulphur Generator 
 description: placeholder 
 size: 2
