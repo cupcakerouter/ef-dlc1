@@ -27,6 +27,8 @@ powerProduction: 2
 ## ^^^ thanks for this, I will make sure to forget it the next time I need to use it
 
 outputLiquid: efdlc-toxic-sludge/0.1
+dumpExtraLiquid: false
+ignoreLiquidFullness: false
 
 drawer: {
   type: DrawMulti
