@@ -81,7 +81,7 @@ updateEffect: {
 	offset: 135
 	offsetX: -4.25
 	offsetY: 0
-	layer: 100
+	layer: 150
   }
 ]
 }
