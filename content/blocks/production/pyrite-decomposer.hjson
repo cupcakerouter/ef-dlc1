@@ -14,6 +14,7 @@ itemCapacity: 25
 
 outputItems: [
     efdlc-iron/2
+    efdlc-sulphur/4
 ]
 
 ### Used to output hydrogen sulfide, either re-add that or remove this message.
@@ -26,7 +27,6 @@ consumes: {
   ]
 	items: [
   efdlc-pyrite/2
-  efdlc-sulphur/4
 	]
 }
 craftTime: 120
