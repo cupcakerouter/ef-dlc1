@@ -77,7 +77,7 @@ shootEffect: [
     	colorTo: E2A00000
       },
 	  {
-	  effect: shootSmokeDisperse
+	  shootEffect: shootSmokeDisperse
 	  }
   	]
 
