@@ -3,7 +3,7 @@ name: boat
 description: Small naval unit. Fires an accurate projectile.
 type: naval
 speed: 1,
-hitSize: 12,
+hitSize: 14,
 health: 1000,
 armor: 4,
 faceTarget: false,
