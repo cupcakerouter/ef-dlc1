@@ -1,10 +1,11 @@
-type: Block
+type: 
 name: Sulphur Generator 
 description: placeholder 
 size: 2
 health: 400
 squareSprite: true
-outputsPower: false
+outputsPower: true
+consumePower: false
 outputsLiquid: true
 itemCapacity: 20
 category: power
