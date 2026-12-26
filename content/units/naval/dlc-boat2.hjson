@@ -62,7 +62,7 @@ color2: 2b8391
 followRotation: false
 radius: 1
 radiusTo: 10
-progress: pow2In
+progress: slope
 }
 ]
 shootEffect: [
