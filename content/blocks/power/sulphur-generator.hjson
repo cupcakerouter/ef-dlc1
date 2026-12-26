@@ -20,13 +20,13 @@ consumes: {
     efdlc-sulphur/1
   ]
 }
+
+powerProduction: 2
+
 //GenericCrafter has outputLiquid and outputLiquids, ConsumeGenerator only has outputLiquid
 ## ^^^ thanks for this, I will make sure to forget it the next time I need to use it
 
 outputLiquid: efdlc-toxic-sludge/0.1
-
-powerProduction: 2
-
 
 drawer: {
   type: DrawMulti
