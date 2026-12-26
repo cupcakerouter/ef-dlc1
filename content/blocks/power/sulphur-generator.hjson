@@ -44,12 +44,12 @@ drawer: {
     } 
     {
 	  type: DrawCrucibleFlame
-	  particleRad: 10
+	  particleRad: 8
 	  flameRad: 3
 	  partcileSize: 4
 	  rotateScl: 2
-	  particles: 50
-	  particleLife: 120
+	  particles: 25
+	  particleLife: 90
 	}
     {
       type: DrawDefault
