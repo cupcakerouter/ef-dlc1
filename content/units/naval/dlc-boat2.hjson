@@ -56,6 +56,7 @@ sprite: mine-bullet
 shootEffect: [
 shootSmokeDisperse
 shootBigSmoke2
+shootSmokeSquareBig
         {
         type: ParticleEffect
         particles: 16
