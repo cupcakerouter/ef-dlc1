@@ -98,13 +98,13 @@ updateEffect: {
 
     {
     type: ParticleEffect
-    particles: 10
+    particles: 2
     lifetime: 60
     sizeFrom: 0.25
     baseRotation: 45
     sizeTo: 2
-    colorFrom: 666666FF
-    colorTo: 66666600
+    colorFrom: fffcce50
+    colorTo: fffcce00
     length: 16
     baseLength: 0
     cone: 20
@@ -116,13 +116,13 @@ updateEffect: {
   }
    {
     type: ParticleEffect
-    particles: 10
+    particles: 2
     lifetime: 60
     sizeFrom: 0.25
     baseRotation: 45
     sizeTo: 2
-    colorFrom: 666666FF
-    colorTo: 66666600
+    colorFrom: fffcce50
+    colorTo: fffcce00
     length: 16
     baseLength: 0
     cone: 20
