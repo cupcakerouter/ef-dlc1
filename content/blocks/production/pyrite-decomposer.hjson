@@ -101,7 +101,7 @@ updateEffect: {
     particles: 10
     lifetime: 60
     sizeFrom: 0.25
-    baseRotation: 0
+    baseRotation: 45
     sizeTo: 2
     colorFrom: 666666FF
     colorTo: 66666600
@@ -110,7 +110,7 @@ updateEffect: {
     cone: 20
 
     useRotation: false
-	offset: 45
+	offset: 0
 	offsetX: 40
 	offsetY: 0
   }
