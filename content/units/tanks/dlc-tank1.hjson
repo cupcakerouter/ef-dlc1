@@ -6,12 +6,12 @@ treadPullOffset: 3
 omniMovement: false
 faceTarget: false
 outlineColor: 13151AFF
-speed: 1.9
+speed: 1.75
 rotateSpeed: 4
 health: 300
 armor: 1
 itemCapacity: 0
-hitSize: 13
+hitSize: 6
 tankMoveVolume: 0.4
 tankMoveSound: tankMoveSmall
 treadRects: [
@@ -70,7 +70,7 @@ shootSmokeSquare
       height: 12
       inaccuracy: 5
       lifetime: 25
-      damage: 10
+      damage: 14
       speed: 3
       accel: 0
       trailColor: feb380
