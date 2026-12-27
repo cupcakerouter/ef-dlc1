@@ -10,22 +10,18 @@ drawMineItem": true,
 liquidBoostIntensity: 1
 rotateSpeed: 4
 squareSprite: false
+
 consumes: {
-       liquids: [
-       {
-           liquid: efdlc-slag
-           amount: 0.05
-           optional: false
-           booster: false
-           },
-       {
-           liquid: efdlc-hydrogen-sulfide
-           amount: 0.016666666666666
-           optional: true
-           booster: true
-       }
-       ]
-  },
+	liquid: efdlc-slag/0.05
+	liquids: {
+		liquids: [
+			efdlc-hydrogen-sulfide/0.0166666666666
+		] 
+		optional: true
+		booster: true
+	}
+}
+
     liquidBoostIntensity: 2
 requirements: [
 efdlc-scrap/35
