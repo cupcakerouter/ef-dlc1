@@ -60,16 +60,9 @@ drawer: {
 	}
     {
       type: DrawLiquidRegion
-		  suffix: -liquid-1
-      drawLiquid: efdlc-hydrogen-sulfide
-      alpha: 0.45
-      padding: 3
-    }
-    {
-      type: DrawLiquidRegion
 		  suffix: -liquid-2
       drawLiquid: efdlc-neutralizer
-      alpha: 0.45
+      alpha: 0.85
       padding: 3
     }
     {
