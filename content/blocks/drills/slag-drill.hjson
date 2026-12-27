@@ -1,5 +1,5 @@
 name: Slag Drill,
-description: Extracts ores from the ground by heating them up using slag. Can only extract basic, softer materials.
+description: Extracts materials from the ground by heating them up using slag. 
 type: Drill,
 hasLiquids: false
 size: 3,
@@ -11,14 +11,22 @@ liquidBoostIntensity: 1
 rotateSpeed: 4
 squareSprite: false
 consumes: {
-       liquid: {
+       liquids: [
+       {
            liquid: efdlc-slag
            amount: 0.05
            optional: false
            booster: false
+           },
+       {
+           liquid: efdlc-hydrogen-sulphide
+           amount: 0.016666666666666
+           optional: true
+           booster: true
        }
+       ]
   },
-    liquidBoostIntensity: 1
+    liquidBoostIntensity: 2
 requirements: [
 efdlc-scrap/35
 efdlc-copper/20
