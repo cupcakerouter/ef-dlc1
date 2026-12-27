@@ -101,7 +101,7 @@ updateEffect: {
     particles: 10
     lifetime: 60
     sizeFrom: 0.25
-    baseRotation: 45
+    baseRotation: 0
     sizeTo: 2
     colorFrom: 666666FF
     colorTo: 66666600
