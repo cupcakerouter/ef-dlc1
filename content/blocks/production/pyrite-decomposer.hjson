@@ -139,7 +139,7 @@ updateEffect: {
     sizeFrom: 0.25
     baseRotation: 45
     sizeTo: 2
-    colorFrom: fffcce70
+    colorFrom: fffcce50
     colorTo: fffcce00
 	layer: 100
     length: 18
