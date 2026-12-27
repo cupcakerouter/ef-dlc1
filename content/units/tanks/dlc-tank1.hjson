@@ -46,7 +46,7 @@ weapons: [
 bullet: {
 smokeEffect: none
 shootEffect: [
-shootSmoke
+shootSmokeSquare
     	{
     	type: ParticleEffect
     	particles: 8
