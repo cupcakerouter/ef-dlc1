@@ -1,7 +1,7 @@
 type: Wall
 name: Large Iron Wall
 description: A wall made out of iron. Has more health then scrap walls.
-size: 1
+size: 2
 armor: 4
 health: 2000
 squareSprite: true
