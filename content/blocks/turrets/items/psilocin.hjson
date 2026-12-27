@@ -45,7 +45,7 @@ ammoTypes: {
       recoil: 5
       smokeEffect: shootSmokeSquare
       trailColor: BEE1ADFF
-      trailWidth: 1
+      trailWidth: 2
       trailLength: 10
       trailParam: 1.8
       trailInterval: 2
@@ -99,7 +99,7 @@ pierceCap: 2
         damage: 42
         despawnSound: dullExplosion
         trailColor: BEE1ADFF
-        trailWidth: 3
+        trailWidth: 1
         trailLength: 8
         trailParam: 1.8
         trailInterval: 2
