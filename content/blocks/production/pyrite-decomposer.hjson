@@ -111,7 +111,7 @@ updateEffect: {
 
     useRotation: false
 	offset: 45
-	offsetX: 4.5
+	offsetX: 40
 	offsetY: 0
   }
 ]
