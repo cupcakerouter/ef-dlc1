@@ -16,10 +16,10 @@ tankMoveVolume: 0.4
 tankMoveSound: tankMoveSmall
 treadRects: [
   {
-    x: 9
-    y: -26
-    width: 18
-    height: 48
+    x: 12
+    y: 2
+    width: 8
+    height: 11
   }
 ]
 weapons: [
