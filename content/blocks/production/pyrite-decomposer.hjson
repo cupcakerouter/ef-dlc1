@@ -132,5 +132,23 @@ updateEffect: {
 	offsetX: 1
 	offsetY: 3
   }
+   {
+    type: ParticleEffect
+    particles: 10
+    lifetime: 60
+    sizeFrom: 0.25
+    baseRotation: 45
+    sizeTo: 2
+    colorFrom: 666666FF
+    colorTo: 66666600
+    length: 16
+    baseLength: 0
+    cone: 20
+
+    useRotation: false
+	offset: 0
+	offsetX: 1
+	offsetY: 8
+  }
 ]
 }
