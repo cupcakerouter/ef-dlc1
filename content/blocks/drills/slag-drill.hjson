@@ -22,7 +22,7 @@ consumes: {
 	}
 }
 
-    liquidBoostIntensity: 0.01
+    liquidBoostIntensity: 1.4
 	# +8% boost (0.08) = +0.33/s items
 requirements: [
 efdlc-scrap/35
