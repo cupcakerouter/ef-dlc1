@@ -15,12 +15,24 @@ hitSize: 13
 tankMoveVolume: 0.4
 tankMoveSound: tankMoveSmall
 treadRects: [
-  {
-    x: 12
-    y: 2
-    width: 8
-    height: 11
-  }
+    {
+        x: -22,
+        y: -13,
+        width: 11,
+        height: 15
+    },
+    {
+        x: 11,
+        y: -14,
+        width: 10,
+        height: 14
+    },
+    {
+        x: -10,
+        y: 15,
+        width: 20,
+        height: 12
+    }
 ]
 weapons: [
   {
