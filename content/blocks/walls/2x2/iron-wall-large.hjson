@@ -1,0 +1,16 @@
+type: Wall
+name: Large Iron Wall
+description: A wall made out of iron. Has more health then scrap walls.
+size: 1
+armor: 4
+health: 2000
+squareSprite: true
+category: defense
+conductivePower: false
+hasPower: false
+buildTime: 48
+
+
+requirements: [
+  efdlc-iron/24
+]
