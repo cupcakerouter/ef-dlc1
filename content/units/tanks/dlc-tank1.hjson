@@ -6,7 +6,7 @@ treadPullOffset: 3
 omniMovement: false
 faceTarget: false
 outlineColor: 13151AFF
-speed: 1
+speed: 2.15
 rotateSpeed: 5
 health: 300
 armor: 1
@@ -39,36 +39,25 @@ weapons: [
     x: 0
     y: 1
     name: dlc-tank1-gun
-    reload: 12
+    reload: 20
     rotate: true
     mirror: false
-    shootSound: energy-blade-launch
+    shootSound: shootStell 
 bullet: {
-
+smokeEffect: none
 shootEffect: [
+shootSmoke
     	{
     	type: ParticleEffect
     	particles: 8
-    	lifetime: 30
+    	lifetime: 10
     	layer: 100.2
-    	cone: 25
-    	length: 25
+    	cone: 20
+    	length: 30
     	sizeFrom: 0.5
     	sizeTo: 3
-    	colorFrom: 2b8391ff
-    	colorTo: 2b839100
-      },
-    	{
-    	type: ParticleEffect
-    	particles: 6
-    	lifetime: 10
-    	layer: 100.1
-    	cone: 20
-    	length: 20
-    	sizeFrom: 0.25
-    	sizeTo: 3
-    	colorFrom: 2b8391ff
-    	colorTo: 2b839100
+    	colorFrom: feb380ff
+    	colorTo: feb38000
       }
   	]
 
@@ -81,16 +70,16 @@ shootEffect: [
       height: 12
       inaccuracy: 5
       lifetime: 25
-      damage: 15
-      speed: 0.05
-      accel: 0.3
-      trailColor: 2b8391
+      damage: 10
+      speed: 1
+      accel: 0
+      trailColor: feb380
       trailWidth: 1.5
-      trailLength: 6
-      backColor: 2b8391
-      frontColor: 7bdbea
-      color: 2b8391
-      hitColor: 2b8391
+      trailLength: 4
+      backColor: feb380
+      frontColor: feb380
+      color: feb380
+      hitColor: feb380
 
       trailParam: 1.6
       trailInterval: 2
@@ -100,11 +89,11 @@ shootEffect: [
         type: WaveEffect
         rotWithParent: true
         followParent: true
-        lifetime: 8
+        lifetime: 6
         sizeFrom: 0
-        sizeTo: 15
-        colorFrom: ffffff
-        colorTo: 2b8391
+        sizeTo: 10
+        colorFrom: feb380
+        colorTo: feb380
       }
     }
   }
