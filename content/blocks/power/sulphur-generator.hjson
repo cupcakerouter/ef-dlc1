@@ -4,7 +4,7 @@ description: Generates power by burning sulphur.
 size: 2
 health: 400
 squareSprite: true
-outputsLiquid: true
+outputsLiquid: false
 hasLiquids: true
 itemCapacity: 20
 category: power
