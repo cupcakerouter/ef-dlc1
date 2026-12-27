@@ -1,6 +1,6 @@
 type: ConsumeGenerator
 name: Sulphur Generator
-description: placeholder
+description: Generates power by burning sulphur.
 size: 2
 health: 400
 squareSprite: true
