@@ -22,7 +22,7 @@ consumes: {
 	}
 }
 
-    liquidBoostIntensity: 2
+    liquidBoostIntensity: 0.54
 requirements: [
 efdlc-scrap/35
 efdlc-copper/20
