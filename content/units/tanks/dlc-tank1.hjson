@@ -1,0 +1,37 @@
+type: tank
+name: Droplet
+description: WIP
+
+treadPullOffset: 3
+omniMovement: false
+faceTarget: false
+outlineColor: 13151AFF
+speed: 1
+rotateSpeed: 5
+health: 300
+armor: 1
+itemCapacity: 0
+hitSize: 13
+tankMoveVolume: 0.4
+tankMoveSound: tankMoveSmall
+treadRects: [
+  {
+    x: 9
+    y: -26
+    width: 18
+    height: 48
+  }
+]
+weapons: [
+  {
+    x: 0
+    y: 1
+    name: dlc-tank1-gun
+    reload: 12
+    rotate: true
+    mirror: false
+    shootSound: energy-blade-launch
+    bullet: {
+basicBulletType
+    }
+  }
