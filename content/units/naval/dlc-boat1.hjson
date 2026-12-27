@@ -7,7 +7,7 @@ hitSize: 8,
 health: 320,
 armor: 2,
 faceTarget: false,
-range: 125,
+range: 150,
 rotateSpeed: 5,
 hovering: false,
 targetAir: true
@@ -31,7 +31,7 @@ recoil: 2
 ejectEffect: none
 
     shootSound: shootCyclone
-    shootSoundVolume: 0.15
+    shootSoundVolume: 0.45
 bullet: {
 
 shootEffect: [
@@ -65,12 +65,12 @@ shootEffect: [
       lifeScaleRandMax: 1.1
       keepVelocity: false
       type: BasicBulletType
-      #sprite:
+
       width: 8
       height: 12
       inaccuracy: 5
       lifetime: 25
-      damage: 15
+      damage: 25
       speed: 0.05
       accel: 0.3
       trailColor: 2b8391
