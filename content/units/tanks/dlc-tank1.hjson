@@ -1,6 +1,6 @@
 type: tank
 name: Droplet
-description: WIP
+description: Small unit that moves on the ground quickly using treads. Rapidly fires small projectiles.
 
 treadPullOffset: 3
 omniMovement: false
@@ -65,13 +65,13 @@ shootSmokeSquare
       lifeScaleRandMax: 1.1
       keepVelocity: false
       type: BasicBulletType
-      #sprite:
+
       width: 8
       height: 12
       inaccuracy: 5
       lifetime: 25
       damage: 10
-      speed: 1
+      speed: 3
       accel: 0
       trailColor: feb380
       trailWidth: 1.5
@@ -89,7 +89,7 @@ shootSmokeSquare
         type: WaveEffect
         rotWithParent: true
         followParent: true
-        lifetime: 6
+        lifetime: 10
         sizeFrom: 0
         sizeTo: 10
         colorFrom: feb380
