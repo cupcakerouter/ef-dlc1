@@ -45,7 +45,7 @@ ammoTypes: {
       recoil: 5
       smokeEffect: shootSmokeSquare
       trailColor: BEE1ADFF
-      trailWidth: 5
+      trailWidth: 1
       trailLength: 10
       trailParam: 1.8
       trailInterval: 2
