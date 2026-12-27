@@ -19,7 +19,7 @@ consumes: {
            booster: false
            },
        {
-           liquid: efdlc-hydrogen-sulphide
+           liquid: efdlc-hydrogen-sulfide
            amount: 0.016666666666666
            optional: true
            booster: true
