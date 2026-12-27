@@ -32,6 +32,6 @@ weapons: [
     mirror: false
     shootSound: energy-blade-launch
     bullet: {
-basicBulletType
+type: basicBulletType
     }
   }
