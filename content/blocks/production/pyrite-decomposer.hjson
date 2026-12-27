@@ -134,7 +134,7 @@ updateEffect: {
   }
    {
     type: ParticleEffect
-    particles: 1
+    particles: 2
     lifetime: 60
     sizeFrom: 0.25
     baseRotation: 45
