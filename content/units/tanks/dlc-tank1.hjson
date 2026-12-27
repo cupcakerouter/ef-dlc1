@@ -31,8 +31,69 @@ weapons: [
     rotate: true
     mirror: false
     shootSound: energy-blade-launch
-    bullet: {
-type: basicBulletType
+bullet: {
+
+shootEffect: [
+    	{
+    	type: ParticleEffect
+    	particles: 8
+    	lifetime: 30
+    	layer: 100.2
+    	cone: 25
+    	length: 25
+    	sizeFrom: 0.5
+    	sizeTo: 3
+    	colorFrom: 2b8391ff
+    	colorTo: 2b839100
+      },
+    	{
+    	type: ParticleEffect
+    	particles: 6
+    	lifetime: 10
+    	layer: 100.1
+    	cone: 20
+    	length: 20
+    	sizeFrom: 0.25
+    	sizeTo: 3
+    	colorFrom: 2b8391ff
+    	colorTo: 2b839100
+      }
+  	]
+
+      lifeScaleRandMin: 1.05
+      lifeScaleRandMax: 1.1
+      keepVelocity: false
+      type: BasicBulletType
+      #sprite:
+      width: 8
+      height: 12
+      inaccuracy: 5
+      lifetime: 25
+      damage: 15
+      speed: 0.05
+      accel: 0.3
+      trailColor: 2b8391
+      trailWidth: 1.5
+      trailLength: 6
+      backColor: 2b8391
+      frontColor: 7bdbea
+      color: 2b8391
+      hitColor: 2b8391
+
+      trailParam: 1.6
+      trailInterval: 2
+      trailEffect: missileTrail
+      
+      despawnEffect: {
+        type: WaveEffect
+        rotWithParent: true
+        followParent: true
+        lifetime: 8
+        sizeFrom: 0
+        sizeTo: 15
+        colorFrom: ffffff
+        colorTo: 2b8391
+      }
     }
   }
 ]
