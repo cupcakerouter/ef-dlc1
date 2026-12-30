@@ -62,7 +62,7 @@ shootEffect: [
 shootSmokeSquare
       {
           type: ParticleEffect
-          cone: 35
+          cone: 25
           particles: 14
           line: true
           lifetime: 30
