@@ -9,7 +9,6 @@ hasItems: true
 hasPower: true
 hasLiquids: true
 
-
 requirements: [
   efdlc-scrap/75
   efdlc-copper/40
