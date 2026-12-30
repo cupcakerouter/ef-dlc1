@@ -62,13 +62,13 @@ shootEffect: [
 shootSmokeSquare
     	{
     	type: ParticleEffect
-    	particles: 8
-    	lifetime: 10
+    	particles: 12
+    	lifetime: 20
     	layer: 100.2
-    	cone: 20
-    	length: 30
+    	cone: 30
+    	length: 50
     	sizeFrom: 0.5
-    	sizeTo: 3
+    	sizeTo: 4
     	colorFrom: feb380ff
     	colorTo: feb38000
       },
