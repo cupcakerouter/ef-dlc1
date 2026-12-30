@@ -48,12 +48,12 @@ weapons: [
     reload: 120
     rotate: true
     mirror: false
-    shootSound: shootStell 
+    shootSound: shootDiffuse
     rotateSpeed: 3
     shoot: {
     type: ShootPattern
     shots: 3
-    shotDelay: 15
+    shotDelay: 10
     }
 
 bullet: {
@@ -81,14 +81,14 @@ shootSmokeSquare
 
       width: 8
       height: 12
-      inaccuracy: 5
+      inaccuracy: 10
       lifetime: 25
-      damage: 14
-      speed: 3
+      damage: 20
+      speed: 5
       accel: 0
       trailColor: feb380
-      trailWidth: 1.5
-      trailLength: 4
+      trailWidth: 2
+      trailLength: 12
       backColor: feb380
       frontColor: feb380
       color: feb380
