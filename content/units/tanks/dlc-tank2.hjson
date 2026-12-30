@@ -49,6 +49,7 @@ weapons: [
     rotate: true
     mirror: false
     shootSound: shootStell 
+    rotateSpeed: 2.6
 ShootPattern: [
 firstShotDelay: 0
 shotDelay: 15
