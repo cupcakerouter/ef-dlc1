@@ -49,7 +49,7 @@ weapons: [
     rotate: true
     mirror: false
     shootSound: shootStell 
-    rotateSpeed: 2.6
+    rotateSpeed: 3
     shoot: {
     type: ShootPattern
     shots: 3
