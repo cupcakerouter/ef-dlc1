@@ -115,11 +115,10 @@ shootSmokeSquare
       },
       {
           type: ParticleEffect
-          cone: 360
-          particles: 14
+          particles: 10
           line: true
-          lifetime: 25
-          length: 40
+          lifetime: 12
+          length: 20
           lenFrom: 4
           lenTo: 1
           strokeFrom: 2
