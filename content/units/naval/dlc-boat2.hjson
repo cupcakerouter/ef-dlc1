@@ -75,7 +75,7 @@ shootSmokeSquareBig
       width: 8
       height: 12
       inaccuracy: 0
-      lifetime: 45
+      lifetime: 60
       damage: 100
       speed: 4
       trailColor: 2b8391
