@@ -107,11 +107,11 @@ drawer: {
       type: RegionPart
       suffix: -side
 	  mirror: true
-	  progress: recoil
-	  heatProgress: recoil
+	  progress: warmup
+	  heatProgress: warmup
 	  moveY: -1
       moveX: 0
-      moveRot: -10
+      moveRot: -25
     }
   ]
 }
