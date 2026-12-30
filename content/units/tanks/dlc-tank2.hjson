@@ -101,7 +101,7 @@ shootSmokeSquare
  #     trailEffect: missileTrail
       
       despawnEffect: [
-      type: multiEffect
+      type: MultiEffect
       {
         type: WaveEffect
         rotWithParent: true
