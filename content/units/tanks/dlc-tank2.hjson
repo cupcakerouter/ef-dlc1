@@ -50,11 +50,11 @@ weapons: [
     mirror: false
     shootSound: shootStell 
     rotateSpeed: 2.6
-ShootPattern: [
-firstShotDelay: 0
-shotDelay: 15
-shots: 3
-  ]
+    shoot: {
+    type: ShootPattern
+    shots: 3
+    shotDelay: 15
+    }
 
 bullet: {
 smokeEffect: none
