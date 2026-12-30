@@ -60,7 +60,6 @@ bullet: {
 smokeEffect: none
 shootEffect: [
 shootSmokeSquare
-thoriumShoot
     	{
     	type: ParticleEffect
     	particles: 8
@@ -72,7 +71,21 @@ thoriumShoot
     	sizeTo: 3
     	colorFrom: feb380ff
     	colorTo: feb38000
-      }
+      },
+      {
+          type: ParticleEffect
+          cone: 10
+          particles: 8
+          line: true
+          lifetime: 30
+          length: 20
+          lenFrom: 3
+          lenTo: 0
+          strokeFrom: 3
+          strokeTo: 0
+          colorFrom: 875da2
+          colorTo: cbb1dc
+    }
   	]
 
       lifeScaleRandMin: 1.05
