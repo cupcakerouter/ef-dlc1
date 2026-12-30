@@ -1,0 +1,111 @@
+type: tank
+name: Droplet
+description: Small unit that moves on the ground quickly using treads. Fires a burst of short-range projectiles.
+
+treadPullOffset: 3
+omniMovement: false
+faceTarget: false
+outlineColor: 13151AFF
+speed: 1.5
+rotateSpeed: 3
+health: 650
+armor: 3
+itemCapacity: 0
+hitSize: 6
+tankMoveVolume: 0.6
+tankMoveSound: tankMoveSmall
+treadRects: [
+    {
+        x: -27,
+        y: 16,
+        width: 17,
+        height: 23
+    }
+    {
+        x: 10,
+        y: 16,
+        width: 17,
+        height: 23
+    }
+    {
+        x: 10,
+        y: -29,
+        width: 9,
+        height: 21
+    }
+    {
+        x: -19,
+        y: -29,
+        width: 9,
+        height: 21
+    }
+]
+weapons: [
+  {
+    x: 0
+    y: 1
+    name: dlc-tank2-gun
+    reload: 120
+    rotate: true
+    mirror: false
+    shootSound: shootStell 
+ShootPattern: {
+firstShotDelay: 0
+shotDelay: 15
+shots: 3
+  }
+bullet: {
+smokeEffect: none
+shootEffect: [
+shootSmokeSquare
+    	{
+    	type: ParticleEffect
+    	particles: 8
+    	lifetime: 10
+    	layer: 100.2
+    	cone: 20
+    	length: 30
+    	sizeFrom: 0.5
+    	sizeTo: 3
+    	colorFrom: feb380ff
+    	colorTo: feb38000
+      }
+  	]
+
+      lifeScaleRandMin: 1.05
+      lifeScaleRandMax: 1.1
+      keepVelocity: false
+      type: BasicBulletType
+
+      width: 8
+      height: 12
+      inaccuracy: 5
+      lifetime: 25
+      damage: 14
+      speed: 3
+      accel: 0
+      trailColor: feb380
+      trailWidth: 1.5
+      trailLength: 4
+      backColor: feb380
+      frontColor: feb380
+      color: feb380
+      hitColor: feb380
+
+      trailParam: 1.6
+      trailInterval: 2
+      trailEffect: missileTrail
+      
+      despawnEffect: {
+        type: WaveEffect
+        rotWithParent: true
+        followParent: true
+        lifetime: 10
+        sizeFrom: 0
+        sizeTo: 10
+        colorFrom: feb380
+        colorTo: feb380
+      }
+    }
+  }
+]
