@@ -100,8 +100,9 @@ shootSmokeSquare
    ##   trailInterval: 2
  #     trailEffect: missileTrail
       
-      despawnEffect: [
+      despawnEffect: {
       type: MultiEffect
+      effects: [
       {
         type: WaveEffect
         rotWithParent: true
@@ -126,7 +127,8 @@ shootSmokeSquare
           colorFrom: feb380
           colorTo: feb38000
     }
-      ]
+    ]
+    }
     }
   }
 ]
