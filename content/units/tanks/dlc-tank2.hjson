@@ -60,6 +60,7 @@ bullet: {
 smokeEffect: none
 shootEffect: [
 shootSmokeSquare
+thoriumShoot
     	{
     	type: ParticleEffect
     	particles: 8
@@ -83,7 +84,7 @@ shootSmokeSquare
       height: 12
       inaccuracy: 10
       lifetime: 25
-      damage: 20
+      damage: 75
       speed: 5
       accel: 0
       trailColor: feb380
