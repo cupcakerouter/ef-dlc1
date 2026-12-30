@@ -65,11 +65,11 @@ shootSmokeSquare
           cone: 25
           particles: 14
           line: true
-          lifetime: 30
+          lifetime: 25
           length: 60
           lenFrom: 4
           lenTo: 1
-          strokeFrom: 3
+          strokeFrom: 2
           strokeTo: 0
           colorFrom: feb380
           colorTo: feb38000
@@ -96,9 +96,9 @@ shootSmokeSquare
       color: feb380
       hitColor: feb380
 
-      trailParam: 1.6
-      trailInterval: 2
-      trailEffect: missileTrail
+ #     trailParam: 1.6
+   ##   trailInterval: 2
+ #     trailEffect: missileTrail
       
       despawnEffect: {
         type: WaveEffect
