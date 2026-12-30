@@ -62,7 +62,7 @@ shootEffect: [
 shootSmokeSquare
       {
           type: ParticleEffect
-          cone: 10
+          cone: 35
           particles: 14
           line: true
           lifetime: 30
@@ -71,8 +71,8 @@ shootSmokeSquare
           lenTo: 1
           strokeFrom: 3
           strokeTo: 0
-          colorFrom: 875da2
-          colorTo: cbb1dc00
+          colorFrom: feb380
+          colorTo: feb38000
     }
   	]
 
