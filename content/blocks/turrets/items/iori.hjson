@@ -1,25 +1,29 @@
 name: Iori
-
+description: Fires heated shrapnel at nearby targets.
 type: ItemTurret
 size: 3
 squareSprite: false
 health: 700
-shootSound: shootDagger
+shootSound: shootAfflict
 hasItems: true
 hasPower: true
 hasLiquids: true
 
+heatRequirement: 6
+maxHeatEfficiency: 1
+
 requirements: [
   efdlc-scrap/75
   efdlc-copper/40
-efdlc-cupride/15
+  efdlc-cupride/15
+  efdlc-iron/50
 ]
 
 
 category: turret
 consumes: {
   power: 3
-  liquid: efdlc-hydrogen/0.5
+#  liquid: efdlc-hydrogen/0.5
 } 
 liquidCapacity: 100
 
@@ -35,7 +39,7 @@ shootY: 12
 
 ammoPerShot: 1
 ammoTypes: {
-  efdlc-cupride: {
+  efdlc-iron: {
       type: BasicBulletType
       width: 2
       height: 2
@@ -104,11 +108,11 @@ drawer: {
       type: RegionPart
       suffix: -side
 	  mirror: true
-	  progress: recoil
-	  heatProgress: recoil
+	  progress: charge
+	  heatProgress: charge
 	  moveY: 0
       moveX: 0
-      moveRot: -25
+      moveRot: -5
     }
   ]
 }
