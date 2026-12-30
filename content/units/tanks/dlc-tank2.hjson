@@ -49,13 +49,13 @@ weapons: [
     rotate: true
     mirror: false
     shootSound: shootStell 
-
-bullet: {
-ShootPattern: {
+ShootPattern: [
 firstShotDelay: 0
 shotDelay: 15
 shots: 3
-  }
+  ]
+
+bullet: {
 smokeEffect: none
 shootEffect: [
 shootSmokeSquare
