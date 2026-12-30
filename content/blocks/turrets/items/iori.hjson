@@ -11,7 +11,6 @@ hasLiquids: true
 
 heatRequirement: 6
 maxHeatEfficiency: 1
-
 requirements: [
   efdlc-scrap/75
   efdlc-copper/40
@@ -27,7 +26,7 @@ consumes: {
 } 
 liquidCapacity: 100
 
-recoil: 1
+recoil: 0
 outlineColor: 181425FF
 targetAir: true
 targetGround: true
@@ -108,11 +107,11 @@ drawer: {
       type: RegionPart
       suffix: -side
 	  mirror: true
-	  progress: charge
-	  heatProgress: charge
-	  moveY: 0
+	  progress: recoil
+	  heatProgress: recoil
+	  moveY: -1
       moveX: 0
-      moveRot: -5
+      moveRot: -10
     }
   ]
 }
