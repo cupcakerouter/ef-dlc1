@@ -105,13 +105,23 @@ drawer: {
   parts: [
     {
       type: RegionPart
-      suffix: -side
+      suffix: -blade
 	  mirror: true
 	  progress: warmup
 	  heatProgress: warmup
 	  moveY: -1
       moveX: 0
       moveRot: -25
+    },
+    {
+      type: RegionPart
+      suffix: -back
+	  mirror: true
+	  progress: warmup
+	  heatProgress: warmup
+	  moveY: -1
+      moveX: 0
+      moveRot: 0
     }
   ]
 }
