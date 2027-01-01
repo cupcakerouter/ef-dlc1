@@ -47,31 +47,47 @@ ammoTypes: {
       speed: 5
       recoil: 1
       smokeEffect: shootSmokeSquare
-      trailColor: BEE1ADFF
+      trailColor: ae5555ff
       trailWidth: 1
       trailLength: 10
       trailParam: 1.8
       trailInterval: 2
       trailEffect: missileTrail
-      backColor: BEE1ADFF
-      hitColor: BEE1ADFF
-      missColor: BEE1ADFF
+      backColor: ae5555ff
+      hitColor: ae5555ff
+      missColor: ae5555ff
 
 pierce: true
 pierceBuilding: false
 pierceCap: 2
 
       despawnEffect: {
-
+	  type: multiEffect
+	  effects: [
+	  {
     type: WaveEffect
     sizeFrom: 0.1
-    sizeTo: 30
+    sizeTo: 8
     strokeFrom: 2
     strokeTo: 0.1
-    colorFrom: BEE1ADFF
-    colorTo: BEE1AD00
-    lifetime: 30
-
+    colorFrom: ae5555ff
+    colorTo: ae555500
+    lifetime: 10
+	}
+      {
+          type: ParticleEffect
+          particles: 6
+          line: true
+          lifetime: 12
+          length: 12
+          lenFrom: 4
+          lenTo: 1
+          strokeFrom: 2
+          strokeTo: 0
+          colorFrom: ae5555ff
+          colorTo: ae555500
+    }
+	]
 }
 
       collidesTeam: false
