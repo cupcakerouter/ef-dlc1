@@ -56,7 +56,7 @@ ammoTypes: {
     height: 10
 	shrinkX: 0
 	shrinkY: 0
-	sprite: mine-bullet
+	sprite: ef-dlc-iori-flak
     damage: 120
     lifetime: 32
     speed: 5
