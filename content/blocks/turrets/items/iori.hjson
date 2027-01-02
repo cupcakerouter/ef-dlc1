@@ -26,7 +26,7 @@ consumes: {
 } 
 liquidCapacity: 100
 
-recoil: 1
+recoil: 2
 outlineColor: 181425FF
 targetAir: true
 targetGround: true
@@ -88,7 +88,7 @@ ammoTypes: {
 	  type: ParticleEffect
 	  lifetime: 60
 	  particles: 3
-	  length: -32
+	  length: 32
 	  cone: 4
 	  layer: 100
 	  colorFrom: FEB380FF
@@ -101,7 +101,7 @@ ammoTypes: {
 	  type: ParticleEffect
 	  lifetime: 70
 	  particles: 4
-	  length: -36
+	  length: 36
 	  cone: 5
 	  layer: 100
 	  colorFrom: DE8468FF
@@ -114,7 +114,7 @@ ammoTypes: {
 	  type: ParticleEffect
 	  lifetime: 80
 	  particles: 5
-	  length: -40
+	  length: 40
 	  cone: 6
 	  layer: 100
 	  colorFrom: BC5452FF
