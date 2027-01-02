@@ -35,16 +35,26 @@ reload: 90
 range: 128
 shootY: 12
 shootCone: 60
-inaccuracy: 10
+inaccuracy: 16
 shootWarmupSpeed: 0.06
 minWarmup: 0.9
 warmupMaintainTime: 180
 
 
 shoot: {
-  type: ShootPattern
-  shots: 5
-  shotDelay: 8
+  type: ShootMulti
+  source: {
+    type: ShootPattern
+    shots: 4
+    shotDelay: 1
+  }
+  dest: [
+    {
+      type: ShootPattern
+      shots: 5
+      shotDelay: 8
+    } 
+  ]
 } 
 
 
@@ -58,14 +68,14 @@ ammoTypes: {
 	shrinkY: 0
 	sprite: ef-dlc-iori-flak
     damage: 120
-    lifetime: 32
-    speed: 5
+    lifetime: 40
+    speed: 6
 	velocityScaleRandMin: 0.8
     velocityScaleRandMax: 1.2
-	drag: 0.012
+	drag: 0.04
     recoil: 1
     smokeEffect: shootSmokeSquare
-    trailColor: 00000100
+    trailColor: 00000000
     trailWidth: 3
     trailLength: 10
     tailParam: 1.8
@@ -74,12 +84,11 @@ ammoTypes: {
 	{
 	  type: ParticleEffect
 	  lifetime: 60
-	  followParent: false
 	  particles: 4
 	  length: -32
 	  cone: 4
-	  colorFrom: ce5555ff
-	  colorTo: 532828ff
+	  colorFrom: FEB380FF
+	  colorTo: 691817FF
 	  interp: pow5Out
 	  sizeFrom: 1.8
 	  sizeTo: 0
@@ -87,12 +96,11 @@ ammoTypes: {
 	{
 	  type: ParticleEffect
 	  lifetime: 70
-	  followParent: false
 	  particles: 6
 	  length: -36
 	  cone: 5
-	  colorFrom: be5555ff
-	  colorTo: 532828ff
+	  colorFrom: DE8468FF
+	  colorTo: 691817FF
 	  interp: pow3Out
 	  sizeFrom: 2
 	  sizeTo: 0
@@ -100,20 +108,19 @@ ammoTypes: {
 	{
 	  type: ParticleEffect
 	  lifetime: 80
-	  followParent: false
 	  particles: 4
 	  length: -40
 	  cone: 6
-	  colorFrom: ae5555ff
-	  colorTo: 532828ff
+	  colorFrom: BC5452FF
+	  colorTo: 691817FF
 	  interp: pow2Out
 	  sizeFrom: 2.2
 	  sizeTo: 0
 	}
 	]
-	color: ce5555ff
-    backColor: ae5555ff
-    hitColor: ae5555ff
+	color: FEB380FF
+    backColor: DE8468FF
+    hitColor: BC5452FF
     pierce: true
     pierceBuilding: false
     pierceCap: 2
@@ -121,13 +128,26 @@ ammoTypes: {
 	type: multiEffect
 	  effects: [
 	  {
+	    type: ParticleEffect
+		sizeFrom: 4
+		sizeTo: 0
+		colorFrom: FEB380FF
+		colorTo: 691817FF
+		lifetime: 60
+		cone: 360
+		particles: 40
+		interp: pow3Out
+		length: 24
+		sizeInterp: pow2In
+	  }
+	  {
         type: WaveEffect
         sizeFrom: 0.1
         sizeTo: 8
         strokeFrom: 2
         strokeTo: 0.1
-        colorFrom: ae5555ff
-        colorTo: ae555500
+        colorFrom: DE8468FF
+        colorTo: 69181700
         lifetime: 10
       }
       {
@@ -140,23 +160,23 @@ ammoTypes: {
         lenTo: 1
         strokeFrom: 2
         strokeTo: 0
-        colorFrom: ae5555ff
-        colorTo: ae555500
+        colorFrom: BC5452FF
+        colorTo: 69181700
       }
 	  ]
     }
     collidesTeam: false
     hitSound: none
     despawnSound: none
-    homingPower: 0.05
+    homingPower: 0.075
     weaveMag: 2
     weaveScale: 4
     hitEffect: {
       type: ExplosionEffect
       lifetime: 30
       waveStroke: 1
-      waveColor: BEE1ADFF
-      sparkColor: BEE1ADFF
+      waveColor: FEB380FF
+      sparkColor: DE8468FF
       waveRad: 3
       smokeSize: 0
       smokeSizeBase: 0
