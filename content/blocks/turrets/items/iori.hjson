@@ -35,7 +35,7 @@ reload: 180
 range: 160
 shootY: 12
 shootCone: 60
-inaccuracy: 18
+inaccuracy: 16
 shootWarmupSpeed: 0.06
 minWarmup: 0.9
 warmupMaintainTime: 180
@@ -46,13 +46,13 @@ shoot: {
   source: {
     type: ShootPattern
     shots: 3
-    shotDelay: 2
+    shotDelay: 3
   }
   dest: [
     {
       type: ShootPattern
       shots: 4
-      shotDelay: 20
+      shotDelay: 24
     } 
   ]
 } 
