@@ -31,7 +31,7 @@ outlineColor: 181425FF
 targetAir: true
 targetGround: true
 rotateSpeed: 2
-reload: 90
+reload: 180
 range: 128
 shootY: 12
 shootCone: 60
@@ -46,13 +46,13 @@ shoot: {
   source: {
     type: ShootPattern
     shots: 4
-    shotDelay: 1
+    shotDelay: 2
   }
   dest: [
     {
       type: ShootPattern
-      shots: 5
-      shotDelay: 8
+      shots: 4
+      shotDelay: 20
     } 
   ]
 } 
@@ -62,6 +62,7 @@ ammoPerShot: 1
 ammoTypes: {
   efdlc-iron: {
     type: BasicBulletType
+	layer: 110
     width: 20
     height: 20
 	shrinkX: 0
@@ -87,6 +88,7 @@ ammoTypes: {
 	  particles: 4
 	  length: -32
 	  cone: 4
+	  layer: 100
 	  colorFrom: FEB380FF
 	  colorTo: 691817FF
 	  interp: pow5Out
@@ -99,6 +101,7 @@ ammoTypes: {
 	  particles: 6
 	  length: -36
 	  cone: 5
+	  layer: 100
 	  colorFrom: DE8468FF
 	  colorTo: 691817FF
 	  interp: pow3Out
@@ -111,6 +114,7 @@ ammoTypes: {
 	  particles: 4
 	  length: -40
 	  cone: 6
+	  layer: 100
 	  colorFrom: BC5452FF
 	  colorTo: 691817FF
 	  interp: pow2Out
@@ -129,13 +133,14 @@ ammoTypes: {
 	  effects: [
 	  {
 	    type: ParticleEffect
-		sizeFrom: 4
+		sizeFrom: 3
 		sizeTo: 0
 		colorFrom: FEB380FF
-		colorTo: 691817FF
+		colorTo: DE8468FF
 		lifetime: 60
 		cone: 360
-		particles: 40
+		layer: 100
+		particles: 36
 		interp: pow3Out
 		length: 24
 		sizeInterp: pow2In
@@ -146,18 +151,20 @@ ammoTypes: {
         sizeTo: 8
         strokeFrom: 2
         strokeTo: 0.1
+		layer: 100
         colorFrom: DE8468FF
         colorTo: 69181700
-        lifetime: 10
+        lifetime: 30
       }
       {
         type: ParticleEffect
         particles: 6
         line: true
-        lifetime: 12
+        lifetime: 36
         length: 12
         lenFrom: 4
         lenTo: 1
+		layer: 100
         strokeFrom: 2
         strokeTo: 0
         colorFrom: BC5452FF
