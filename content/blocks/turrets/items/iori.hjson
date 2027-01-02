@@ -4,7 +4,7 @@ type: ItemTurret
 size: 3
 squareSprite: false
 health: 700
-shootSound: shootAfflict
+shootSound: shootCleroi
 hasItems: true
 hasPower: true
 hasLiquids: true
@@ -32,7 +32,7 @@ targetAir: true
 targetGround: true
 rotateSpeed: 2
 reload: 180
-range: 128
+range: 160
 shootY: 12
 shootCone: 60
 inaccuracy: 18
@@ -68,13 +68,13 @@ ammoTypes: {
 	shrinkX: 0
 	shrinkY: 0
 	sprite: ef-dlc-iori-flak
-    damage: 30
-	splashDamage: 50
+    damage: 60
+	splashDamage: 30
 	splashDamageRadius: 8
     lifetime: 40
-    speed: 6
-	velocityScaleRandMin: 0.8
-    velocityScaleRandMax: 1.2
+    speed: 8
+	velocityScaleRandMin: 1
+    velocityScaleRandMax: 1.4
 	drag: 0.04
     recoil: 1
     smokeEffect: shootSmokeSquare
@@ -142,36 +142,11 @@ ammoTypes: {
 		lifetime: 60
 		cone: 360
 		layer: 100
-		particles: 36
+		particles: 24
 		interp: pow3Out
 		length: 24
 		sizeInterp: pow2In
 	  }
-	  {
-        type: WaveEffect
-        sizeFrom: 0.1
-        sizeTo: 8
-        strokeFrom: 2
-        strokeTo: 0.1
-		layer: 100
-        colorFrom: DE8468FF
-        colorTo: 69181700
-        lifetime: 30
-      }
-      {
-        type: ParticleEffect
-        particles: 6
-        line: true
-        lifetime: 36
-        length: 12
-        lenFrom: 4
-        lenTo: 1
-		layer: 100
-        strokeFrom: 2
-        strokeTo: 0
-        colorFrom: BC5452FF
-        colorTo: 69181700
-      }
 	  ]
     }
     collidesTeam: false
