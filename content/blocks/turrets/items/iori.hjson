@@ -68,7 +68,7 @@ ammoTypes: {
 	shrinkX: 0
 	shrinkY: 0
 	sprite: ef-dlc-iori-flak
-    damage: 60
+    damage: 50
 	splashDamage: 30
 	splashDamageRadius: 8
     lifetime: 40
