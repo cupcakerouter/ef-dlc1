@@ -107,7 +107,7 @@ ammoTypes: {
 	  colorFrom: DE8468FF
 	  colorTo: 691817FF
 	  interp: pow3Out
-	  sizeFrom: 1.8
+	  sizeFrom: 2
 	  sizeTo: 0
 	}
 	{
@@ -120,7 +120,7 @@ ammoTypes: {
 	  colorFrom: BC5452FF
 	  colorTo: 691817FF
 	  interp: pow2Out
-	  sizeFrom: 2
+	  sizeFrom: 2.4
 	  sizeTo: 0
 	}
 	]
@@ -157,18 +157,17 @@ ammoTypes: {
     weaveMag: 2
     weaveScale: 4
     hitEffect: {
-      type: ExplosionEffect
+      type: ParticleEffect
       lifetime: 30
-      waveStroke: 1
-      waveColor: FEB380FF
-      sparkColor: DE8468FF
-      waveRad: 3
-      smokeSize: 0
-      smokeSizeBase: 0
-      sparks: 6
-      sparkRad: 18
-      sparkLen: 1.5
-      sparkStroke: 1.2
+      cone: 360
+	  sizeInterp: pow2In
+	  sizeFrom: 2
+	  sizeTo: 0
+	  colorFrom: DE8468FF
+	  colorTo: 691817FF
+	  interp: pow5Out
+	  length: 16
+	  particles: 12
     }
   }
 } 
