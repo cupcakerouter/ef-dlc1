@@ -26,7 +26,7 @@ consumes: {
 } 
 liquidCapacity: 100
 
-recoil: 0
+recoil: 1
 outlineColor: 181425FF
 targetAir: true
 targetGround: true
@@ -39,78 +39,74 @@ shootY: 12
 ammoPerShot: 1
 ammoTypes: {
   efdlc-iron: {
-      type: BasicBulletType
-      width: 2
-      height: 2
-      damage: 150
-      lifetime: 30
-      speed: 5
-      recoil: 1
-      smokeEffect: shootSmokeSquare
-      trailColor: ae5555ff
-      trailWidth: 1
-      trailLength: 10
-      trailParam: 1.8
-      trailInterval: 2
-      trailEffect: missileTrail
-      backColor: ae5555ff
-      hitColor: ae5555ff
-      missColor: ae5555ff
-
-pierce: true
-pierceBuilding: false
-pierceCap: 2
-
-      despawnEffect: {
-	  type: multiEffect
+    type: BasicBulletType
+    width: 2
+    height: 2
+	sprite: mine-bullet
+    damage: 120
+    lifetime: 32
+    speed: 5
+    recoil: 1
+    smokeEffect: shootSmokeSquare
+    trailColor: ae5555ff
+    trailWidth: 1
+    trailLength: 10
+    tailParam: 1.8
+    trailInterval: 2
+    trailEffect: missileTrail
+    backColor: ae5555ff
+    hitColor: ae5555ff
+    pierce: true
+    pierceBuilding: false
+    pierceCap: 2
+    despawnEffect: {
+	type: multiEffect
 	  effects: [
 	  {
-    type: WaveEffect
-    sizeFrom: 0.1
-    sizeTo: 8
-    strokeFrom: 2
-    strokeTo: 0.1
-    colorFrom: ae5555ff
-    colorTo: ae555500
-    lifetime: 10
-	}
-      {
-          type: ParticleEffect
-          particles: 6
-          line: true
-          lifetime: 12
-          length: 12
-          lenFrom: 4
-          lenTo: 1
-          strokeFrom: 2
-          strokeTo: 0
-          colorFrom: ae5555ff
-          colorTo: ae555500
-    }
-	]
-}
-
-      collidesTeam: false
-      hitSound: none
-      despawnSound: none
-      homingPower: 0.05
-      weaveMag: 2
-      weaveScale: 4
-      hitEffect: {
-        type: ExplosionEffect
-        lifetime: 30
-        waveStroke: 1
-        waveColor: BEE1ADFF
-        sparkColor: BEE1ADFF
-        waveRad: 3
-        smokeSize: 0
-        smokeSizeBase: 0
-        sparks: 6
-        sparkRad: 18
-        sparkLen: 1.5
-        sparkStroke: 1.2
+        type: WaveEffect
+        sizeFrom: 0.1
+        sizeTo: 8
+        strokeFrom: 2
+        strokeTo: 0.1
+        colorFrom: ae5555ff
+        colorTo: ae555500
+        lifetime: 10
       }
-
+      {
+        type: ParticleEffect
+        particles: 6
+        line: true
+        lifetime: 12
+        length: 12
+        lenFrom: 4
+        lenTo: 1
+        strokeFrom: 2
+        strokeTo: 0
+        colorFrom: ae5555ff
+        colorTo: ae555500
+      }
+	  ]
+    }
+    collidesTeam: false
+    hitSound: none
+    despawnSound: none
+    homingPower: 0.05
+    weaveMag: 2
+    weaveScale: 4
+    hitEffect: {
+      type: ExplosionEffect
+      lifetime: 30
+      waveStroke: 1
+      waveColor: BEE1ADFF
+      sparkColor: BEE1ADFF
+      waveRad: 3
+      smokeSize: 0
+      smokeSizeBase: 0
+      sparks: 6
+      sparkRad: 18
+      sparkLen: 1.5
+      sparkStroke: 1.2
+    }
   }
 } 
 
@@ -124,20 +120,15 @@ drawer: {
       suffix: -blade
 	  mirror: true
 	  progress: warmup
-	  heatProgress: warmup
 	  moveY: -1
-      moveX: 0
-      moveRot: 10
-    },
+      moveX: 1
+    }
     {
       type: RegionPart
       suffix: -back
 	  mirror: false
 	  progress: warmup
-	  heatProgress: warmup
 	  moveY: -1
-      moveX: 0
-      moveRot: 0
     }
   ]
 }
