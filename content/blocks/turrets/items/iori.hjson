@@ -31,29 +31,87 @@ outlineColor: 181425FF
 targetAir: true
 targetGround: true
 rotateSpeed: 2
-reload: 15
+reload: 90
 range: 128
 shootY: 12
+shootCone: 60
+inaccuracy: 10
+shootWarmupSpeed: 0.06
+minWarmup: 0.9
+warmupMaintainTime: 180
+
+
+shoot: {
+  type: ShootPattern
+  shots: 5
+  shotDelay: 12
+} 
 
 
 ammoPerShot: 1
 ammoTypes: {
   efdlc-iron: {
     type: BasicBulletType
-    width: 2
-    height: 2
+    width: 5
+    height: 5
 	sprite: mine-bullet
     damage: 120
     lifetime: 32
     speed: 5
+	velocityScaleRandMin: 0.8
+    velocityScaleRandMax: 1.2
+	drag: 0.012
     recoil: 1
     smokeEffect: shootSmokeSquare
     trailColor: ae5555ff
-    trailWidth: 1
+    trailWidth: 3
     trailLength: 10
     tailParam: 1.8
-    trailInterval: 2
-    trailEffect: missileTrail
+    trailInterval: 1
+    trailEffect: [
+	{
+	  type: ParticleEffect
+	  lifetime: 60
+	  followParent: false
+	  particles: 4
+	  length: -32
+	  cone: 4
+	  layer: 100.2
+	  colorFrom: ae5555ff
+	  colorTo: 532828ff
+	  interp: pow5Out
+	  sizeFrom: 1.8
+	  sizeTo: 0
+	}
+	{
+	  type: ParticleEffect
+	  lifetime: 70
+	  followParent: false
+	  particles: 6
+	  length: -36
+	  cone: 5
+	  layer: 100.2
+	  colorFrom: ae5555ff
+	  colorTo: 532828ff
+	  interp: pow3Out
+	  sizeFrom: 2
+	  sizeTo: 0
+	}
+	{
+	  type: ParticleEffect
+	  lifetime: 80
+	  followParent: false
+	  particles: 4
+	  length: -40
+	  cone: 6
+	  layer: 100.2
+	  colorFrom: ae5555ff
+	  colorTo: 532828ff
+	  interp: pow2Out
+	  sizeFrom: 2.2
+	  sizeTo: 0
+	}
+	]
     backColor: ae5555ff
     hitColor: ae5555ff
     pierce: true
