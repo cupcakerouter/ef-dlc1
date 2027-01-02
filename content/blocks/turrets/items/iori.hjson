@@ -80,6 +80,7 @@ ammoTypes: {
     smokeEffect: shootSmokeSquare
     trailColor: 00000000
     trailWidth: 3
+	trailRotation: true
     trailLength: 10
     tailParam: 1.8
     trailInterval: 1.2
@@ -89,6 +90,7 @@ ammoTypes: {
 	  lifetime: 60
 	  particles: 3
 	  length: 32
+	  baseRotation: 180
 	  cone: 4
 	  layer: 100
 	  colorFrom: FEB380FF
@@ -102,6 +104,7 @@ ammoTypes: {
 	  lifetime: 70
 	  particles: 4
 	  length: 36
+	  baseRotation: 180
 	  cone: 5
 	  layer: 100
 	  colorFrom: DE8468FF
@@ -115,6 +118,7 @@ ammoTypes: {
 	  lifetime: 80
 	  particles: 5
 	  length: 40
+	  baseRotation: 180
 	  cone: 6
 	  layer: 100
 	  colorFrom: BC5452FF
