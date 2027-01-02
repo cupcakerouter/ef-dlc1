@@ -52,8 +52,8 @@ ammoPerShot: 1
 ammoTypes: {
   efdlc-iron: {
     type: BasicBulletType
-    width: 10
-    height: 10
+    width: 20
+    height: 20
 	shrinkX: 0
 	shrinkY: 0
 	sprite: ef-dlc-iori-flak
@@ -65,7 +65,7 @@ ammoTypes: {
 	drag: 0.012
     recoil: 1
     smokeEffect: shootSmokeSquare
-    trailColor: ce5555ff
+    trailColor: 00000100
     trailWidth: 3
     trailLength: 10
     tailParam: 1.8
@@ -78,7 +78,6 @@ ammoTypes: {
 	  particles: 4
 	  length: -32
 	  cone: 4
-	  layer: 100.2
 	  colorFrom: ce5555ff
 	  colorTo: 532828ff
 	  interp: pow5Out
